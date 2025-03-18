@@ -256,7 +256,7 @@ _**Screenshot:** Styled homepage with navigation and buttons_
 
 ![Styled homepage with navigation and buttons](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/Styled%20homepage%20with%20navigation%20and%20buttons.jpg?raw=true)
 
-Styled dashboard page with navigation and buttons_
+_Styled dashboard page with navigation and buttons_
 
 ![Styled dashboard page](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/Styled%20dashboard%20page.jpg?raw=true)
 
