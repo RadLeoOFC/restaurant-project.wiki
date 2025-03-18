@@ -56,9 +56,7 @@ To apply Laravel migrations and create necessary tables, the following command w
 php artisan migrate
 ```
 
-If an error related to missing tables occurred, it was resolved by running the migration again.
-
-_**Screenshot:** SQL error due to missing session table_  
+_**Screenshot:** Terminal output showing the success of the migration command. 
 
 
 ![Migrations to database](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/First%20migration%20to%20database.jpg?raw=true)
