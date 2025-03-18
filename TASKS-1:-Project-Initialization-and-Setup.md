@@ -123,7 +123,11 @@ The `resources/views/home.blade.php` and `resources/views/dashboard.blade.php` f
 ```
 
 _**Screenshot:** Home page and Dashboard page in browser_  
-_Скриншот: Главная страница и страница Dashboard в браузере_  
+_Скриншот: Главная страница и страница Dashboard в браузере_ 
+
+![Home page in Browser](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/Home%20page%20in%20Browser.jpg?raw=true) 
+
+![Dashboard page in Browser](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/Dashboard%20page%20in%20Browser.jpg?raw=true)
 
 ***
 
@@ -244,6 +248,8 @@ nav a {
 _**Screenshot:** Styled homepage with navigation and buttons_  
 
 ![Styled homepage with navigation and buttons](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/Styled%20homepage%20with%20navigation%20and%20buttons.jpg?raw=true)
+
+![Styled dashboard page](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/Styled%20dashboard%20page.jpg?raw=true)
 
 ***
 
