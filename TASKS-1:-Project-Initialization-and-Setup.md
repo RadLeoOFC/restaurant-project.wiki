@@ -14,6 +14,8 @@ This command initializes a fresh Laravel installation with all necessary depende
 _**Screenshot:** Installing Laravel project using Composer_  
 _Скриншот: Установка Laravel проекта через Composer_  
 
+![Installing Laravel using composer](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/laravel%20project%20installation.jpg?raw=true)
+
 ***
 
 ### Step 2: Configuring the Environment File (.env)
@@ -31,7 +33,9 @@ DB_PASSWORD=secret
 ```
 
 _**Screenshot:** Editing the .env file_  
-_Скриншот: Редактирование файла .env_  
+_Скриншот: Редактирование файла .env_ 
+
+![ .env file setup](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/env%20file%20setup.jpg?raw=true) 
 
 ***
 
@@ -39,7 +43,11 @@ _Скриншот: Редактирование файла .env_
 A new MySQL database named `restaurant_project_db` was created in phpMyAdmin to match the `.env` configuration.
 
 _**Screenshot:** Creating the database in phpMyAdmin_  
-_Скриншот: Создание базы данных в phpMyAdmin_  
+_Скриншот: Создание базы данных в phpMyAdmin_ 
+
+![Database creation in phpMyAdmin](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/Database%20creation.jpg?raw=true) 
+
+![Database in phpMyAdmin created successfully ](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/Database%20created.jpg?raw=true)
 
 To apply Laravel migrations and create necessary tables, the following command was run:
 
@@ -51,6 +59,10 @@ If an error related to missing tables occurred, it was resolved by running the m
 
 _**Screenshot:** SQL error due to missing session table_  
 _Скриншот: Ошибка SQL из-за отсутствующей таблицы sessions_  
+
+![Migrations to database](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/First%20migration%20to%20database.jpg?raw=true)
+
+![Database after migrations](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/Database%20after%20first%20migrations.jpg?raw=true)
 
 ***
 
@@ -230,7 +242,8 @@ nav a {
 ```
 
 _**Screenshot:** Styled homepage with navigation and buttons_  
-_Скриншот: Стилизованная главная страница с навигацией и кнопками_  
+
+![Styled homepage with navigation and buttons](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/Styled%20homepage%20with%20navigation%20and%20buttons.jpg?raw=true)
 
 ***
 
