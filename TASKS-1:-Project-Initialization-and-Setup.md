@@ -13,9 +13,6 @@ This command initializes a fresh Laravel installation with all necessary depende
 
 _**Screenshot:** Installing Laravel project using Composer_  
 
-
-![Installing Laravel using composer](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/laravel%20project%20installation.jpg?raw=true)
-
 ![Installing Laravel using composer](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/End%20of%20laravel%20project%20installation.jpg?raw=true)
 
 ***
