@@ -16,6 +16,8 @@ _Скриншот: Установка Laravel проекта через Composer
 
 ![Installing Laravel using composer](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/laravel%20project%20installation.jpg?raw=true)
 
+![Installing Laravel using composer](https://github.com/MariaGena/Images-for-second-progect/blob/main/task1/End%20of%20laravel%20project%20installation.jpg?raw=true)
+
 ***
 
 ### Step 2: Configuring the Environment File (.env)
