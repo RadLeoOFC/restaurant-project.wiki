@@ -93,35 +93,41 @@ The `resources/views/home.blade.php` and `resources/views/dashboard.blade.php` f
 #### `resources/views/home.blade.php`
 
 ```blade
-@extends('layouts.app')
 
-@section('title', 'Home')
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home</title>
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+</head>
+<body>
+    <h1>Welcome to the home page!</h1>
+    <a href="/dashboard">Go to the dashboard</a>
+</body>
+</html>
 
-@section('content')
-<div class="home-container">
-    <h1>Welcome to the restaurant management system!</h1>
-    <p>Manage reservations, desks, and more with ease.</p>
-
-    <div class="button-container">
-        <a href="{{ url('/dashboard') }}" class="btn btn-primary">Go to Dashboard</a>
-        <a href="{{ url('/register') }}" class="btn btn-secondary">Register</a>
-        <a href="{{ url('/login') }}" class="btn btn-outline-primary">Login</a>
-    </div>
-</div>
-@endsection
 ```
 
 #### `resources/views/dashboard.blade.php`
 
 ```blade
-@extends('layouts.app')
 
-@section('title', 'Dashboard')
-
-@section('content')
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+    <link rel="stylesheet" href="{{ asset('css/style.css') }}">
+</head>
+<body>
     <h1>This is the dashboard</h1>
-    <a href="{{ url('/') }}">Go to home</a>
-@endsection
+    <a href="/">Go to home</a>
+</body>
+</html>
+
 ```
 
 _**Screenshot:** Home page and Dashboard page in browser_  
