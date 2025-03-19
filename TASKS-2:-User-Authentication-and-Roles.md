@@ -21,17 +21,26 @@ Then, migrations were run:
 php artisan migrate
 ```
 
+![Breeze install success](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/breeze%20install%20success.jpg?raw=true)
+
 ### **2. Customizing Login and Registration Forms**
 The default login and registration forms provided by Breeze were customized to match the project's design. 
 
 _**Screenshot: Login and Registration Forms Customization**_  
 _Скриншот: Настроенные формы входа и регистрации_
 
+![Login form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/Login%20form.jpg?raw=true)
+
+![Registration form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/Registration%20form.jpg?raw=true)
+
+
 ### **3. Testing Authentication**
 Once authentication was set up, a test user was registered to verify the login process.
 
 _**Screenshot: User Logged in and Redirected to Dashboard**_  
 _Скриншот: Пользователь успешно вошел в систему и был перенаправлен в Dashboard_
+
+![User Logged in and Redirected to Dashboard](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/User%20Logged%20in%20and%20Redirected%20to%20Dashboard.jpg?raw=true)
 
 ***
 
@@ -62,6 +71,8 @@ php artisan migrate
 
 _**Screenshot: Running Migration for Roles Table**_  
 _Скриншот: Запуск миграции для таблицы ролей_
+
+![Create roles table](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/create_roles_table.jpg?raw=true)
 
 ### **2. Creating the Role Model**
 A model for roles was created using the command:
@@ -103,6 +114,8 @@ Route::middleware(['auth'])->group(function () {
 
 _**Screenshot: Role Management Page with CRUD Operations**_  
 _Скриншот: Страница управления ролями с возможностью CRUD-операций_
+
+![Role Management Page with CRUD Operations](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/Role%20Management%20Page%20with%20CRUD%20Operations.jpg?raw=true)
 
 ### **4. Implementing Middleware for Role-Based Access Control**
 Middleware was created to restrict access based on roles:
