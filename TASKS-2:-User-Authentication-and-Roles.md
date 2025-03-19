@@ -174,9 +174,11 @@ _**Screenshot: User Access Restricted Based on Role**_
 
 ### **4. GitHab final push**
 
-_**Screenshot: GitHab final push**_ 
+_**Screenshot: GitHab commit**_ 
 
 ![GitHab commit](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/GitHab%20commit.jpg?raw=true)
+
+_**Screenshot: GitHab final push**_
 
 ![GitHab final push](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/GitHab%20final%20push.jpg?raw=true)
 
