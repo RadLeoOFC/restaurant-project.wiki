@@ -1,4 +1,4 @@
-# TASK 2: User Authentication and Roles
+# TASKS 2: User Authentication and Roles
 
 ## Task 1: Authentication Implementation
 
@@ -27,7 +27,7 @@ php artisan migrate
 The default login and registration forms provided by Breeze were customized to match the project's design. 
 
 _**Screenshot: Login and Registration Forms Customization**_  
-_Скриншот: Настроенные формы входа и регистрации_
+
 
 ![Login form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/Login%20form.jpg?raw=true)
 
@@ -38,7 +38,7 @@ _Скриншот: Настроенные формы входа и регист�
 Once authentication was set up, a test user was registered to verify the login process.
 
 _**Screenshot: User Logged in and Redirected to Dashboard**_  
-_Скриншот: Пользователь успешно вошел в систему и был перенаправлен в Dashboard_
+
 
 ![User Logged in and Redirected to Dashboard](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/User%20Logged%20in%20and%20Redirected%20to%20Dashboard.jpg?raw=true)
 
@@ -70,7 +70,7 @@ php artisan migrate
 ```
 
 _**Screenshot: Running Migration for Roles Table**_  
-_Скриншот: Запуск миграции для таблицы ролей_
+
 
 ![Create roles table](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/create_roles_table.jpg?raw=true)
 
@@ -117,7 +117,7 @@ Route::middleware(['auth'])->group(function () {
 ```
 
 _**Screenshot: Role Management Page with CRUD Operations**_  
-_Скриншот: Страница управления ролями с возможностью CRUD-операций_
+
 
 ![Role Management Page with CRUD Operations](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/Role%20Management%20Page%20with%20CRUD%20Operations.jpg?raw=true)
 
@@ -159,7 +159,7 @@ Route::middleware(['auth', 'role:admin'])->group(function () {
 ```
 
 _**Screenshot: User Access Restricted Based on Role**_  
-_Скриншот: Доступ пользователя ограничен на основе роли_
+
 
 ![User Access Restricted Based on Role.jpg](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/User%20Access%20Restricted%20Based%20on%20Role.jpg?raw=true)
 
@@ -170,6 +170,15 @@ _Скриншот: Доступ пользователя ограничен на
 ![Guest can not manage roles](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/Guest%20can%20not%20manage%20roles.jpg?raw=true)
 
 ![Users with roles in database](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/Users%20with%20roles%20in%20database.jpg?raw=true)
+
+
+### **4. GitHab final push**
+
+_**Screenshot: GitHab final push**_ 
+
+![GitHab commit](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/GitHab%20commit.jpg?raw=true)
+
+![GitHab final push](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/GitHab%20final%20push.jpg?raw=true)
 
 ***
 
@@ -184,8 +193,3 @@ This task successfully integrated authentication using Laravel Breeze and implem
 
 _The system is now fully functional, allowing user authentication and role-based authorization._ 
 
-_**Screenshot: GitHab final push**_ 
-
-![GitHab commit](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/GitHab%20commit.jpg?raw=true)
-
-![GitHab final push](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/GitHab%20final%20push.jpg?raw=true)
