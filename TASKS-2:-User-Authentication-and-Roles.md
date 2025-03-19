@@ -74,6 +74,10 @@ _Скриншот: Запуск миграции для таблицы роле�
 
 ![Create roles table](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/create_roles_table.jpg?raw=true)
 
+![Running Migration for Roles Table](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/Running%20Migration%20for%20Roles%20Table.jpg?raw=true)
+
+
+
 ### **2. Creating the Role Model**
 A model for roles was created using the command:
 
@@ -157,6 +161,16 @@ Route::middleware(['auth', 'role:admin'])->group(function () {
 _**Screenshot: User Access Restricted Based on Role**_  
 _Скриншот: Доступ пользователя ограничен на основе роли_
 
+![User Access Restricted Based on Role.jpg](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/User%20Access%20Restricted%20Based%20on%20Role.jpg?raw=true)
+
+![User Authorization as Guest](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/User%20Authorization%20as%20Guest.jpg?raw=true)
+
+![User Authorized as Guest](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/User%20Authorized%20as%20Guest.jpg?raw=true)
+
+![Guest can not manage roles](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/Guest%20can%20not%20manage%20roles.jpg?raw=true)
+
+![Users with roles in database](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/Users%20with%20roles%20in%20database.jpg?raw=true)
+
 ***
 
 ## **Conclusion**
@@ -170,3 +184,8 @@ This task successfully integrated authentication using Laravel Breeze and implem
 
 _The system is now fully functional, allowing user authentication and role-based authorization._ 
 
+_**Screenshot: GitHab final push**_ 
+
+![GitHab commit](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/GitHab%20commit.jpg?raw=true)
+
+![GitHab final push](https://github.com/MariaGena/Images-for-second-progect/blob/main/task2/GitHab%20final%20push.jpg?raw=true)
