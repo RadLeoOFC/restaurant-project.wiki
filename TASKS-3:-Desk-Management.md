@@ -243,7 +243,7 @@ _Screenshot: Desk was updated
 
 _Screenshot: Warning before deletion of desk
 
-https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Warning%20before%20deletion%20of%20desk.jpg?raw=true
+![Warning before deletion of desks ](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Warning%20before%20deletion%20of%20desk.jpg?raw=true)
 
 _Screenshot: Deletion of desk
 
