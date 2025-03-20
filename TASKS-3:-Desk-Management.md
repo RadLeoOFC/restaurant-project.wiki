@@ -36,7 +36,11 @@ php artisan migrate
 
 _Screenshot: Migration file (Миграция столов)_
 
+![Desk migration file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desks%20migration%20file.jpg?raw=true)
+
 _Screenshot: Migration execution result (Результат миграции)_
+
+![Migration execution result](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Migration%20execution%20result.jpg?raw=true)
 
 ### 1.2 Seeding Initial Desk Data
 
@@ -94,7 +98,11 @@ php artisan db:seed --class=DeskSeeder
 
 _Screenshot: DeskSeeder file (Сидер столов)_
 
+![DeskSeeder file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/DeskSeeder%20file.jpg?raw=true)
+
 _Screenshot: Seeding execution result (Результат седера)_
+
+![Seeding execution result](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Seeding%20execution%20result.jpg?raw=true)
 
 ***
 
@@ -176,6 +184,12 @@ class DeskController extends Controller
 
 _Screenshot: DeskController file (Контроллер столов)_
 
+![DeskController file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20Controller%20file.jpg?raw=true)
+
+![DeskController file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/DeskController%20file.jpg?raw=true)
+
+![DeskController file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/DeskController%20file%20code.jpg?raw=true)
+
 ### 2.2 Setting Up Routes
 
 Routes were added in `routes/web.php` to enable CRUD functionality:
@@ -202,8 +216,16 @@ The following Blade files were created:
 - `resources/views/desks/edit.blade.php`
 
 _Screenshot: Desk list UI (Интерфейс списка столов)_  
+
+![Desk list in UI](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20list%20UI.jpg?raw=true)
+
 _Screenshot: Desk creation form (Форма создания стола)_  
+
+![Desk creation form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20creation%20form.jpg?raw=true)
+
 _Screenshot: Desk edit form (Форма редактирования стола)_  
+
+![Desk edit form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20edit%20form.jpg?raw=true)
 
 ***
 
