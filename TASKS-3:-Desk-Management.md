@@ -96,11 +96,11 @@ The database was then seeded using:
 php artisan db:seed --class=DeskSeeder
 ```
 
-_Screenshot: DeskSeeder file (Сидер столов)_
+_Screenshot: DeskSeeder file
 
 ![DeskSeeder file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/DeskSeeder%20file.jpg?raw=true)
 
-_Screenshot: Seeding execution result (Результат седера)_
+_Screenshot: Seeding execution result
 
 ![Seeding execution result](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Seeding%20execution%20result.jpg?raw=true)
 
