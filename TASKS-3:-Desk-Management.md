@@ -205,7 +205,7 @@ Route::middleware(['auth'])->group(function () {
 });
 ```
 
-_Screenshot: Routes setup (Настройка маршрутов)_
+_Screenshot: Routes setup_
 
 ![Routes setup](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Routes%20setup.jpg?raw=true)
 
@@ -217,19 +217,48 @@ The following Blade files were created:
 - `resources/views/desks/create.blade.php`
 - `resources/views/desks/edit.blade.php`
 
-_Screenshot: Desk list UI (Интерфейс списка столов)_  
+_Screenshot: Desk list UI_  
 
 ![Desk list in UI](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20list%20UI.jpg?raw=true)
 
-_Screenshot: Desk creation form (Форма создания стола)_  
+_Screenshot: Desk list after first creation in UI
+
+![Desk list after first creation in UI](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20list%20after%20first%20creation%20in%20UI.jpg?raw=true)
+
+_Screenshot: Desk creation form_  
 
 ![Desk creation form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20creation%20form.jpg?raw=true)
 
-_Screenshot: Desk edit form (Форма редактирования стола)_  
+_Screenshot: Desk was created
+
+![Desk was created](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20was%20created.jpg?raw=true)
+
+_Screenshot: Desk edit form_  
 
 ![Desk edit form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20edit%20form.jpg?raw=true)
 
+_Screenshot: Desk was updated
+
+![Desk was updated](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20was%20updated.jpg?raw=true)
+
+_Screenshot: Warning before deletion of desk
+
+https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Warning%20before%20deletion%20of%20desk.jpg?raw=true
+
+_Screenshot: Deletion of desk
+
+![Desk was deleted](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20was%20deleted.jpg?raw=true)
+
 ***
+
+### Final GitHab push 
+
+_Screenshot: Final push to GitHab
+
+![Final push to GitHab](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Final%20push%20to%20GitHab.jpg?raw=true)
+
+***
+
 
 ## Conclusion
 
