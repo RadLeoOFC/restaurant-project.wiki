@@ -198,13 +198,13 @@ _Screenshot: DeskController file_
 Routes were added in `routes/web.php` to enable CRUD functionality:
 
 ```php
-Route::middleware(['auth'])->group(function () {
-    Route::get('/desks', [DeskController::class, 'index'])->name('desks.index');
-    Route::get('/desks/create', [DeskController::class, 'create'])->name('desks.create');
-    Route::post('/desks', [DeskController::class, 'store'])->name('desks.store');
-    Route::get('/desks/{desk}/edit', [DeskController::class, 'edit'])->name('desks.edit');
-    Route::put('/desks/{desk}', [DeskController::class, 'update'])->name('desks.update');
-    Route::delete('/desks/{desk}', [DeskController::class, 'destroy'])->name('desks.destroy');
+Route::middleware(['auth', 'verified'])->group(function () {
+    // Dashboard (only for authenticated users)
+    Route::get('/dashboard', function () {
+        return view('dashboard');
+    })->name('dashboard');
+    
+    Route::resource('desks', DeskController::class);
 });
 ```
 
