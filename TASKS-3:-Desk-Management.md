@@ -34,13 +34,16 @@ After modifying the migration, it was executed with:
 php artisan migrate
 ```
 
-_Screenshot: Migration file (Миграция столов)_
+_Screenshot: Migration file_
 
 ![Desk migration file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desks%20migration%20file.jpg?raw=true)
 
-_Screenshot: Migration execution result (Результат миграции)_
+_Screenshot: Migration execution result_
 
 ![Migration execution result](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Migration%20execution%20result.jpg?raw=true)
+
+
+
 
 ### 1.2 Seeding Initial Desk Data
 
@@ -96,11 +99,11 @@ The database was then seeded using:
 php artisan db:seed --class=DeskSeeder
 ```
 
-_Screenshot: DeskSeeder file
+_Screenshot: DeskSeeder file_
 
 ![DeskSeeder file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/DeskSeeder%20file.jpg?raw=true)
 
-_Screenshot: Seeding execution result
+_Screenshot: Seeding execution result_
 
 ![Seeding execution result](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Seeding%20execution%20result.jpg?raw=true)
 
@@ -182,7 +185,7 @@ class DeskController extends Controller
 }
 ```
 
-_Screenshot: DeskController file (Контроллер столов)_
+_Screenshot: DeskController file_
 
 ![DeskController file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20Controller%20file.jpg?raw=true)
 
@@ -221,7 +224,7 @@ _Screenshot: Desk list UI_
 
 ![Desk list in UI](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20list%20UI.jpg?raw=true)
 
-_Screenshot: Desk list after first creation in UI
+_Screenshot: Desk list after first creation in UI_
 
 ![Desk list after first creation in UI](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20list%20after%20first%20creation%20in%20UI.jpg?raw=true)
 
@@ -229,7 +232,7 @@ _Screenshot: Desk creation form_
 
 ![Desk creation form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20creation%20form.jpg?raw=true)
 
-_Screenshot: Desk was created
+_Screenshot: Desk was created_
 
 ![Desk was created](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20was%20created.jpg?raw=true)
 
@@ -237,15 +240,15 @@ _Screenshot: Desk edit form_
 
 ![Desk edit form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20edit%20form.jpg?raw=true)
 
-_Screenshot: Desk was updated
+_Screenshot: Desk was updated_
 
 ![Desk was updated](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20was%20updated.jpg?raw=true)
 
-_Screenshot: Warning before deletion of desk
+_Screenshot: Warning before deletion of desk_
 
 ![Warning before deletion of desks ](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Warning%20before%20deletion%20of%20desk.jpg?raw=true)
 
-_Screenshot: Deletion of desk
+_Screenshot: Deletion of desk_
 
 ![Desk was deleted](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Desk%20was%20deleted.jpg?raw=true)
 
@@ -253,7 +256,7 @@ _Screenshot: Deletion of desk
 
 ### Final GitHab push 
 
-_Screenshot: Final push to GitHab
+_Screenshot: Final push to GitHab_
 
 ![Final push to GitHab](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Final%20push%20to%20GitHab.jpg?raw=true)
 
