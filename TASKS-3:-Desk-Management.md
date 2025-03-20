@@ -207,6 +207,8 @@ Route::middleware(['auth'])->group(function () {
 
 _Screenshot: Routes setup (Настройка маршрутов)_
 
+![Routes setup](https://github.com/MariaGena/Images-for-second-progect/blob/main/task3/Routes%20setup.jpg?raw=true)
+
 ### 2.3 Creating Blade Templates
 
 The following Blade files were created:
