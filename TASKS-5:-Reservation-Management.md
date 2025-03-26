@@ -22,6 +22,8 @@ php artisan make:model Reservation -m
 
 _Screenshot 1: Model and migration creation (Создание модели и миграции)_
 
+![Model and migration creation](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Model%20and%20migration%20creation.jpg?raw=true)
+
 The migration file was edited to include the required columns and define the foreign key constraint:
 
 ```php
@@ -39,6 +41,8 @@ Schema::create('reservations', function (Blueprint $table) {
 
 _Screenshot 2: Migration file with foreign key (Миграция с внешним ключом)_
 
+![Migration with foreign key](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Migration%20with%20foreign%20key.jpg?raw=true)
+
 Migration was executed using:
 
 ```
@@ -46,6 +50,8 @@ php artisan migrate
 ```
 
 _Screenshot 3: Migration executed (Применение миграций)_
+
+![Migration executed](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Migration%20executed.jpg?raw=true)
 
 ***
 
@@ -66,6 +72,8 @@ Route::resource('reservations', ReservationController::class);
 ```
 
 _Screenshot 5: Resource routing (Роутинг для CRUD)_
+
+![Routing for CRUD](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Routing%20for%20CRUD.jpg?raw=true)
 
 The controller includes full CRUD logic along with desk availability validation in the `store()` method.
 
