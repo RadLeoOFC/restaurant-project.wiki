@@ -65,6 +65,8 @@ php artisan make:controller ReservationController --resource
 
 _Screenshot 4: Controller creation (Создание контроллера)_
 
+![Controller creation](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Controller%20creation.jpg?raw=true)
+
 The `web.php` file was updated with resource routing:
 
 ```php
@@ -78,6 +80,8 @@ _Screenshot 5: Resource routing (Роутинг для CRUD)_
 The controller includes full CRUD logic along with desk availability validation in the `store()` method.
 
 _Screenshot 6: Desk availability check (Проверка доступности рабочего места)_
+
+![Desk availability check](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Desk%20availability%20check.jpg?raw=true)
 
 ***
 
