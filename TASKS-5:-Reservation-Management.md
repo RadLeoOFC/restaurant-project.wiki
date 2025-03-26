@@ -65,6 +65,10 @@ php artisan make:controller ReservationController --resource
 
 _Screenshot 4: Controller creation (Создание контроллера)_
 
+![ReservationController was created](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/ReservationController%20was%20created.jpg?raw=true)
+
+
+
 ![Controller creation](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Controller%20creation.jpg?raw=true)
 
 The `web.php` file was updated with resource routing:
@@ -101,11 +105,11 @@ _Screenshot 8: Reservation list table (Таблица с бронировани�
 
 ***
 
-## Optional Enhancements
+## GitHab push
 
-Though not required in the assignment, a detailed view (`show.blade.php`) and button _View_ were implemented to enhance user experience by allowing detailed read access.
+_Screenshot 9: Successful push to GitHab
 
-_Screenshot 9: Show view display (Детальный просмотр брони)_
+![Successful push to GitHab](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Successful%20push%20to%20GitHab.jpg?raw=true)
 
 ***
 
