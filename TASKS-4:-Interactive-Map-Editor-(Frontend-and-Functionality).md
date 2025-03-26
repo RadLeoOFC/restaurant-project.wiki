@@ -83,6 +83,11 @@ _Скриншот 5: Карта восстановлена после выбор
 
 ***
 
+## Git hab push:
+
+_Screenshot: The project was successfully pushed to GitHab
+
+![Successful push to GitHab](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Successful%20push%20to%20GitHab.jpg?raw=true)
 
 ## Conclusion
 
