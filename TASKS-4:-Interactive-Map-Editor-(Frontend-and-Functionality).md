@@ -14,7 +14,7 @@ _Screenshot: Initial interface with desk layout and zoom/pan enabled_
 
 ![Initial interface with desk layout and zoom/pan enabled](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Initial%20interface%20with%20desk%20layout%20and%20zoom%20and%20pan%20enabled.jpg?raw=true)
 
-_Screenshot: The map was zoomed up
+_Screenshot: The map was zoomed up_
 
 ![Initial interface with desk layout and zoom & pan enabled (zoomed in)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Initial%20interface%20with%20desk%20layout%20and%20zoom%20&%20pan%20enabled.jpg?raw=true)
 
