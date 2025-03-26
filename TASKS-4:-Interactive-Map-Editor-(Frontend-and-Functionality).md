@@ -13,6 +13,10 @@ A responsive and interactive desk layout was implemented using a combination of 
 _Screenshot 1: Initial interface with desk layout and zoom/pan enabled_  
 _Скриншот 1: Начальный интерфейс с отображением столов и возможностью масштабирования и прокрутки_
 
+![Initial interface with desk layout and zoom/pan enabled](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Initial%20interface%20with%20desk%20layout%20and%20zoom%20and%20pan%20enabled.jpg?raw=true)
+
+![Initial interface with desk layout and zoom & pan enabled (zoomed in)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Initial%20interface%20with%20desk%20layout%20and%20zoom%20&%20pan%20enabled.jpg?raw=true)
+
 ***
 
 
@@ -28,6 +32,12 @@ Using the `interact.js` library, drag-and-drop functionality was enabled on all 
 _Screenshot 2: Desks being rearranged via drag-and-drop_  
 _Скриншот 2: Перетаскивание столов на карте_
 
+![Desks being rearranged via drag-and-drop](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Desks%20being%20rearranged%20via%20drag-and-drop.jpg?raw=true)
+
+![Desks being rearranged via drag-and-drop](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Desks%20being%20rearranged%20via%20drag-and-drop%20(the%20user%20have%20to%20agree%20before%20dropping%20will%20save%20in%20database).jpg?raw=true)
+
+![Desks being rearranged via drag-and-drop](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Desks%20being%20rearranged%20via%20drag-and-drop%20(desk%20was%20dropped%20on%20new%20psition).jpg?raw=true)
+
 ***
 
 
@@ -41,6 +51,8 @@ CRUD functionality was integrated into the map interface:
 
 _Screenshot 3: Edit modal shown after clicking a desk_  
 _Скриншот 3: Открытое модальное окно для редактирования стола_
+
+![Edit modal shown after clicking a desk](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Edit%20modal%20shown%20after%20clicking%20a%20desk.jpg?raw=true)
 
 ***
 
@@ -57,6 +69,8 @@ Snapshot logic was fully implemented:
 
 _Screenshot 4: Snapshot date dropdown and reset functionality_  
 _Скриншот 4: Выпадающий список дат снепшотов и кнопка сброса_
+
+
 
 _Screenshot 5: Snapshot restored after selecting date and refreshing_  
 _Скриншот 5: Карта восстановлена после выбора даты и перезагрузки_
