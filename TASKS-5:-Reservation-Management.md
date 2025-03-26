@@ -121,5 +121,3 @@ All required features were implemented according to the task:
 - Complete CRUD was developed.
 - Desk availability is validated before creating a reservation.
 - Views were styled consistently with the rest of the application for a professional UI.
-
-Optional improvements (like `show.blade.php`) were implemented to further enhance usability.
