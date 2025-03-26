@@ -49,7 +49,7 @@ Migration was executed using:
 php artisan migrate
 ```
 
-_Screenshot 3: Migration executed (Применение миграций)_
+_Screenshot 3: Migration executed_
 
 ![Migration executed](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Migration%20executed.jpg?raw=true)
 
