@@ -68,6 +68,8 @@ Snapshot logic was fully implemented:
 - Desk layout is dynamically updated via AJAX without page reload.
 - After clicking “Reset Map”, an instructional alert prompts users to refresh the page for full consistency.
 
+_Screenshot: Snapshot was created
+
 ![Creating new snapshot](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Creating%20new%20snapshot.jpg?raw=true)
 
 _Screenshot: Snapshot date dropdown and reset functionality_  
@@ -80,7 +82,7 @@ _Screenshot: A reminder to refresh the page after clicking the reset map button
 ![A reminder to refresh the page after clicking the reset map button](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/A%20reminder%20to%20refresh%20the%20page%20after%20clicking%20the%20Reset%20map%20button.jpg?raw=true)
 
 _Screenshot: Snapshot restored after selecting date and refreshing_  
-_Скриншот 5: Карта восстановлена после выбора даты и перезагрузки_
+_Скриншот: Карта восстановлена после выбора даты и перезагрузки_
 
 ![Snapshot restored after selecting date and refreshing](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Snapshot%20restored%20after%20selecting%20date%20and%20refreshing.jpg?raw=true)
 
