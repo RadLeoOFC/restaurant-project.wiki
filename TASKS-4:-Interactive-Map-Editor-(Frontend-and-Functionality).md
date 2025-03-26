@@ -11,7 +11,6 @@ A responsive and interactive desk layout was implemented using a combination of 
 - Zooming and panning were implemented to enhance user experience for navigating large desk maps.
 
 _Screenshot: Initial interface with desk layout and zoom/pan enabled_  
-_Скриншот: Начальный интерфейс с отображением столов и возможностью масштабирования и прокрутки_
 
 ![Initial interface with desk layout and zoom/pan enabled](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Initial%20interface%20with%20desk%20layout%20and%20zoom%20and%20pan%20enabled.jpg?raw=true)
 
@@ -51,7 +50,6 @@ CRUD functionality was integrated into the map interface:
 - _Delete Desk:_ An option in the modal allows for deletion after confirmation.
 
 _Screenshot: Edit modal shown after clicking a desk_  
-_Скриншот: Открытое модальное окно для редактирования стола_
 
 ![Edit modal shown after clicking a desk](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Edit%20modal%20shown%20after%20clicking%20a%20desk.jpg?raw=true)
 
@@ -68,21 +66,19 @@ Snapshot logic was fully implemented:
 - Desk layout is dynamically updated via AJAX without page reload.
 - After clicking “Reset Map”, an instructional alert prompts users to refresh the page for full consistency.
 
-_Screenshot: Snapshot was created
+_Screenshot: Snapshot was created_
 
 ![Creating new snapshot](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Creating%20new%20snapshot.jpg?raw=true)
 
 _Screenshot: Snapshot date dropdown and reset functionality_  
-_Скриншот: Выпадающий список дат снепшотов и кнопка сброса_
 
 ![Snapshot date dropdown and reset functionality](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Snapshot%20date%20dropdown%20and%20reset%20functionality.jpg?raw=true)
 
-_Screenshot: A reminder to refresh the page after clicking the reset map button
+_Screenshot: A reminder to refresh the page after clicking the reset map button_
 
 ![A reminder to refresh the page after clicking the reset map button](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/A%20reminder%20to%20refresh%20the%20page%20after%20clicking%20the%20Reset%20map%20button.jpg?raw=true)
 
 _Screenshot: Snapshot restored after selecting date and refreshing_  
-_Скриншот: Карта восстановлена после выбора даты и перезагрузки_
 
 ![Snapshot restored after selecting date and refreshing](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Snapshot%20restored%20after%20selecting%20date%20and%20refreshing.jpg?raw=true)
 
@@ -90,7 +86,7 @@ _Скриншот: Карта восстановлена после выбора
 
 ## GitHab push:
 
-_Screenshot: The project was successfully pushed to GitHab
+_Screenshot: The project was successfully pushed to GitHab_
 
 ![Successful push to GitHab](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Successful%20push%20to%20GitHab.jpg?raw=true)
 
