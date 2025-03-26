@@ -88,7 +88,7 @@ _Скриншот: Карта восстановлена после выбора
 
 ***
 
-## Git hab push:
+## GitHab push:
 
 _Screenshot: The project was successfully pushed to GitHab
 
