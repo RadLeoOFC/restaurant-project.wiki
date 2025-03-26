@@ -97,8 +97,6 @@ A Bootstrap-styled form was used for reservation creation. Desk selection is pro
 
 _Screenshot 7: Create form with dropdowns (Форма создания брони с выпадающими списками)_
 
-![Create form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Create%20form.jpg?raw=true)
-
 ![Create form with dropdowns](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Create%20form%20with%20dropdowns.jpg?raw=true)
 
 ![Create form with dropdowns](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Create%20%20form%20%20with%20%20dropdowns.jpg?raw=true)
