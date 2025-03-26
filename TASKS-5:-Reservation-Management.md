@@ -20,7 +20,7 @@ The Reservation model and its corresponding migration were generated using the L
 php artisan make:model Reservation -m
 ```
 
-_Screenshot 1: Model and migration creation (Создание модели и миграции)_
+_Screenshot 1: Model and migration creation_
 
 ![Model and migration creation](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Model%20and%20migration%20creation.jpg?raw=true)
 
@@ -39,7 +39,7 @@ Schema::create('reservations', function (Blueprint $table) {
 });
 ```
 
-_Screenshot 2: Migration file with foreign key (Миграция с внешним ключом)_
+_Screenshot 2: Migration file with foreign key_
 
 ![Migration with foreign key](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Migration%20with%20foreign%20key.jpg?raw=true)
 
@@ -63,7 +63,7 @@ A resource controller was generated:
 php artisan make:controller ReservationController --resource
 ```
 
-_Screenshot 4: Controller creation (Создание контроллера)_
+_Screenshot 4: Controller creation_
 
 ![ReservationController was created](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/ReservationController%20was%20created.jpg?raw=true)
 
@@ -77,13 +77,13 @@ The `web.php` file was updated with resource routing:
 Route::resource('reservations', ReservationController::class);
 ```
 
-_Screenshot 5: Resource routing (Роутинг для CRUD)_
+_Screenshot 5: Resource routing_
 
 ![Routing for CRUD](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Routing%20for%20CRUD.jpg?raw=true)
 
 The controller includes full CRUD logic along with desk availability validation in the `store()` method.
 
-_Screenshot 6: Desk availability check (Проверка доступности рабочего места)_
+_Screenshot 6: Desk availability check_
 
 ![Desk availability check](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Desk%20availability%20check.jpg?raw=true)
 
@@ -95,19 +95,19 @@ _Screenshot 6: Desk availability check (Проверка доступности 
 
 A Bootstrap-styled form was used for reservation creation. Desk selection is provided via dropdown for existing desks, and status is limited to predefined values: _new, confirmed, cancelled_.
 
-_Screenshot 7: Create form with dropdowns (Форма создания брони с выпадающими списками)_
+_Screenshot 7: Create form with dropdowns_
 
 ### Index View
 
 A styled table displays all reservations with options to view, edit, or delete.
 
-_Screenshot 8: Reservation list table (Таблица с бронированиями)_
+_Screenshot 8: Reservation list table_
 
 ***
 
 ## GitHab push
 
-_Screenshot 9: Successful push to GitHab
+_Screenshot 9: Successful push to GitHab_
 
 ![Successful push to GitHab](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Successful%20push%20to%20GitHab.jpg?raw=true)
 
