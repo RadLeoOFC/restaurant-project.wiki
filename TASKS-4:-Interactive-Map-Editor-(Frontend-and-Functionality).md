@@ -10,10 +10,12 @@ A responsive and interactive desk layout was implemented using a combination of 
   - Orange: Selected
 - Zooming and panning were implemented to enhance user experience for navigating large desk maps.
 
-_Screenshot 1: Initial interface with desk layout and zoom/pan enabled_  
-_Скриншот 1: Начальный интерфейс с отображением столов и возможностью масштабирования и прокрутки_
+_Screenshot: Initial interface with desk layout and zoom/pan enabled_  
+_Скриншот: Начальный интерфейс с отображением столов и возможностью масштабирования и прокрутки_
 
 ![Initial interface with desk layout and zoom/pan enabled](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Initial%20interface%20with%20desk%20layout%20and%20zoom%20and%20pan%20enabled.jpg?raw=true)
+
+_Screenshot: The map was zoomed up
 
 ![Initial interface with desk layout and zoom & pan enabled (zoomed in)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Initial%20interface%20with%20desk%20layout%20and%20zoom%20&%20pan%20enabled.jpg?raw=true)
 
@@ -29,8 +31,7 @@ Using the `interact.js` library, drag-and-drop functionality was enabled on all 
 - On drop, a confirmation prompt appears asking the user whether to save the new position.
 - Coordinates are recalculated and optionally persisted.
 
-_Screenshot 2: Desks being rearranged via drag-and-drop_  
-_Скриншот 2: Перетаскивание столов на карте_
+_Screenshots: Desks being rearranged via drag-and-drop_  
 
 ![Desks being rearranged via drag-and-drop](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Desks%20being%20rearranged%20via%20drag-and-drop.jpg?raw=true)
 
@@ -49,8 +50,8 @@ CRUD functionality was integrated into the map interface:
 - _Edit Desk:_ Clicking on a desk opens a modal with form fields to change name, capacity, status, and coordinates.
 - _Delete Desk:_ An option in the modal allows for deletion after confirmation.
 
-_Screenshot 3: Edit modal shown after clicking a desk_  
-_Скриншот 3: Открытое модальное окно для редактирования стола_
+_Screenshot: Edit modal shown after clicking a desk_  
+_Скриншот: Открытое модальное окно для редактирования стола_
 
 ![Edit modal shown after clicking a desk](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Edit%20modal%20shown%20after%20clicking%20a%20desk.jpg?raw=true)
 
@@ -69,14 +70,16 @@ Snapshot logic was fully implemented:
 
 ![Creating new snapshot](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Creating%20new%20snapshot.jpg?raw=true)
 
-_Screenshot 4: Snapshot date dropdown and reset functionality_  
-_Скриншот 4: Выпадающий список дат снепшотов и кнопка сброса_
+_Screenshot: Snapshot date dropdown and reset functionality_  
+_Скриншот: Выпадающий список дат снепшотов и кнопка сброса_
 
 ![Snapshot date dropdown and reset functionality](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Snapshot%20date%20dropdown%20and%20reset%20functionality.jpg?raw=true)
 
+_Screenshot: A reminder to refresh the page after clicking the reset map button
+
 ![A reminder to refresh the page after clicking the reset map button](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/A%20reminder%20to%20refresh%20the%20page%20after%20clicking%20the%20Reset%20map%20button.jpg?raw=true)
 
-_Screenshot 5: Snapshot restored after selecting date and refreshing_  
+_Screenshot: Snapshot restored after selecting date and refreshing_  
 _Скриншот 5: Карта восстановлена после выбора даты и перезагрузки_
 
 ![Snapshot restored after selecting date and refreshing](https://github.com/MariaGena/Images-for-second-progect/blob/main/task4/Snapshot%20restored%20after%20selecting%20date%20and%20refreshing.jpg?raw=true)
