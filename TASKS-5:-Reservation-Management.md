@@ -95,7 +95,7 @@ _Screenshot 6: Desk availability check (Проверка доступности 
 
 A Bootstrap-styled form was used for reservation creation. Desk selection is provided via dropdown for existing desks, and status is limited to predefined values: _new, confirmed, cancelled_.
 
-_Screenshot 7: Create form with dropdowns (Форма создания брони с выпадающими списками)_
+_Screenshots 7: Create form with dropdowns (Форма создания брони с выпадающими списками)_
 
 ![Create form with dropdowns](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Create%20form%20with%20dropdowns.jpg?raw=true)
 
@@ -107,13 +107,19 @@ _Screenshot 7: Create form with dropdowns (Форма создания брон�
 
 A styled table displays all reservations with options to view, edit, or delete.
 
-_Screenshot 8: Reservation list table (Таблица с бронированиями)_
+_Screenshot 8: Reservation list table
 
 ![Index table](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Index%20table.jpg?raw=true)
 
+_Screenshot 9: Edit form with dropdowns
+
 ![Edit form with dropdowns](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Edit%20form%20with%20dropdowns.jpg?raw=true)
 
+_Screenshot 10: Warning before delition of reservation
+
 ![Warning before delition of reservation](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Warning%20before%20delition%20of%20reservation.jpg?raw=true)
+
+_Screenshot 11: Reservation was deleted
 
 ![Reservation was deleted](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Reservation%20was%20deleted.jpg?raw=true)
 
@@ -121,7 +127,7 @@ _Screenshot 8: Reservation list table (Таблица с бронировани�
 
 ## GitHab push
 
-_Screenshot 9: Successful push to GitHab
+_Screenshot 12: Successful push to GitHab
 
 ![Successful push to GitHab](https://github.com/MariaGena/Images-for-second-progect/blob/main/task5/Successful%20push%20to%20GitHab.jpg?raw=true)
 
