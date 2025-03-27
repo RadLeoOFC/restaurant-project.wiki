@@ -70,9 +70,17 @@ _Screenshot 9: Create customer form_
 
 ![Create customer form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Create%20customer%20form.jpg?raw=true)
 
+![Customer was created](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20was%20created.jpg?raw=true)
+
 _Screenshot 10:_ Edit customer form_
 
 ![Edit customer form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Edit%20customer%20form.jpg?raw=true)
+
+![Customer was updated](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20was%20updated.jpg?raw=true)
+
+![Warning before deletion of customer](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Warning%20before%20deletion%20of%20customer.jpg?raw=true)
+
+![Customer was deleted](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20was%20deleted.jpg?raw=true)
 
 ***
 
