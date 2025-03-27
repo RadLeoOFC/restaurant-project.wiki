@@ -53,7 +53,15 @@ A fully functional CRUD interface for managing customers was developed:
 - Routes were defined using the `resource` method.
 
 _Screenshot 6 (рус: Контроллер CustomerController с CRUD):_ CustomerController with CRUD logic  
+
+![CustomerController with CRUD](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/CustomerController%20with%20CRUD.jpg?raw=true)
+
+![CustomerController with CRUD](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20Controller%20with%20CRUD.jpg?raw=true)
+
 _Screenshot 7 (рус: Добавленные маршруты для клиентов):_ Customer routes in web.php  
+
+![Customer routes in web.php file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20routes%20in%20web.php%20file.jpg?raw=true)
+
 _Screenshot 8 (рус: Таблица клиентов):_ Customer list Blade view  
 _Screenshot 9 (рус: Форма создания клиента):_ Create customer form  
 _Screenshot 10 (рус: Форма редактирования клиента):_ Edit customer form
