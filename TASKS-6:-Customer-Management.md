@@ -31,8 +31,16 @@ A new model and migration for the `Customer` entity were created with the follow
 Validation rules were implemented to ensure input correctness. The email field is unique, and all fields except `preferred_language` are required.
 
 _Screenshot 1 (рус: Код миграции таблицы клиентов):_ Customer table migration  
+
+![Customer table migration code](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20table%20migration%20code.jpg?raw=true)
+
 _Screenshot 2 (рус: Успешная миграция клиентов):_ Successful migration of customers table  
+
+![Successful migration of customers table](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Successful%20migration%20of%20%20customers%20table.jpg?raw=true)
+
 _Screenshot 3 (рус: Модель Customer с fillable и связью):_ Customer model with fillable attributes and relationship
+
+![Customer model with fillable and relationship](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20model%20with%20fillable%20and%20relationship.jpg?raw=true)
 
 ***
 
