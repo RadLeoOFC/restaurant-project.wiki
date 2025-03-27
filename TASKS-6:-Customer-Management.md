@@ -63,8 +63,13 @@ _Screenshot 7 (рус: Добавленные маршруты для клиен
 ![Customer routes in web.php file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20routes%20in%20web.php%20file.jpg?raw=true)
 
 _Screenshot 8 (рус: Таблица клиентов):_ Customer list Blade view  
+
+![Customer list Blade view](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20list%20Blade%20view.jpg?raw=true)
+
 _Screenshot 9 (рус: Форма создания клиента):_ Create customer form  
 _Screenshot 10 (рус: Форма редактирования клиента):_ Edit customer form
+
+![Edit customer form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Edit%20customer%20form.jpg?raw=true)
 
 ***
 
@@ -72,8 +77,13 @@ _Screenshot 10 (рус: Форма редактирования клиента):
 
 The `reservations` table was updated to include a `customer_id` foreign key. The `Reservation` model was updated to define the `customer()` relationship. The `ReservationController` and related views were refactored to use `customer_id` instead of manual `customer_name` and `contact` inputs.
 
-_Screenshot 11 (рус: Успешная миграция reservations с customer_id):_ Successful migration with `customer_id` foreign key  
+_Screenshot 11 (рус: Успешная миграция reservations с customer_id):_ Successful migration with `customer_id` foreign key 
+
+![Successful migration with customer_id foreign key](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Successful%20migration%20with%20customer_id%20foreign%20key.jpg?raw=true)
+ 
 _Screenshot 5 (рус: Модель Reservation с customer()):_ Reservation model with `customer()` relationship
+
+![Reservation model with customer() relationship.jpg](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Reservation%20model%20with%20%20customer()%20relationship.jpg?raw=true)
 
 ***
 
