@@ -1,1 +1,67 @@
-TASKS 6: Customer Management
+
+# Task Report: Customer Management
+
+***
+
+## Database Architecture Adjustment
+
+After completing Task 5, it was discovered that the structure of the `reservations` table did not fully align with the overall database architecture. For example, the `reservations` table included a `contact` column, which was not present in the architectural plan. More importantly, the `reservations` table was only connected to the `desks` table, whereas the architecture required it to be linked to both the `desks` and `customers` tables through foreign keys.
+
+In Task 5, the field `customer_name` was used, which accepted input manually and was not linked to the `customers` table. However, the architecture required a foreign key `customer_id`.
+
+To begin Task 6, the migration of the `reservations` table was rolled back. Then, the migration file was updated to match the architecture, including foreign keys to both the `desks` and `customers` tables. Following that, the migration was re-run, including both `reservations` and `customers` tables.
+
+The following files were also updated accordingly:
+- `app/Models/Reservation.php`
+- `app/Http/Controllers/ReservationController.php`
+- Blade templates for `reservations`
+
+***
+
+## Task 1: Customer Model and Migration
+
+A new model and migration for the `Customer` entity were created with the following attributes:
+
+- `id`
+- `name`
+- `email`
+- `phone`
+- `preferred_language`
+
+Validation rules were implemented to ensure input correctness. The email field is unique, and all fields except `preferred_language` are required.
+
+_Screenshot 1 (рус: Код миграции таблицы клиентов):_ Customer table migration  
+_Screenshot 2 (рус: Успешная миграция клиентов):_ Successful migration of customers table  
+_Screenshot 3 (рус: Модель Customer с fillable и связью):_ Customer model with fillable attributes and relationship
+
+***
+
+## Task 2: Customer CRUD Interface
+
+A fully functional CRUD interface for managing customers was developed:
+
+- `CustomerController` was created with methods for listing, creating, editing, updating, and deleting customers.
+- Views were added for listing (`index.blade.php`), creating (`create.blade.php`), and editing (`edit.blade.php`) customers.
+- Routes were defined using the `resource` method.
+
+_Screenshot 6 (рус: Контроллер CustomerController с CRUD):_ CustomerController with CRUD logic  
+_Screenshot 7 (рус: Добавленные маршруты для клиентов):_ Customer routes in web.php  
+_Screenshot 8 (рус: Таблица клиентов):_ Customer list Blade view  
+_Screenshot 9 (рус: Форма создания клиента):_ Create customer form  
+_Screenshot 10 (рус: Форма редактирования клиента):_ Edit customer form
+
+***
+
+## Linking Customers to Reservations
+
+The `reservations` table was updated to include a `customer_id` foreign key. The `Reservation` model was updated to define the `customer()` relationship. The `ReservationController` and related views were refactored to use `customer_id` instead of manual `customer_name` and `contact` inputs.
+
+_Screenshot 11 (рус: Успешная миграция reservations с customer_id):_ Successful migration with `customer_id` foreign key  
+_Screenshot 5 (рус: Модель Reservation с customer()):_ Reservation model with `customer()` relationship
+
+***
+
+## Conclusion
+
+The structure of the `reservations` table was aligned with the architectural design of the database. A complete Customer model and CRUD interface were implemented. All necessary connections between `customers` and `reservations` were established via foreign keys, and all related controllers and views were updated to reflect this integration. This setup ensures consistency with the database design and improves the reliability of customer data management.
+
