@@ -67,6 +67,9 @@ _Screenshot 8 (рус: Таблица клиентов):_ Customer list Blade vi
 ![Customer list Blade view](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20list%20Blade%20view.jpg?raw=true)
 
 _Screenshot 9 (рус: Форма создания клиента):_ Create customer form  
+
+![Create customer form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Create%20customer%20form.jpg?raw=true)
+
 _Screenshot 10 (рус: Форма редактирования клиента):_ Edit customer form
 
 ![Edit customer form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Edit%20customer%20form.jpg?raw=true)
