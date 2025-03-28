@@ -75,6 +75,8 @@ _Laravel's built-in notification system was integrated into the project to handl
 
    _*Скриншот: страница dashboard с отображаемыми уведомлениями*_
 
+![Dashboard page with notifications rendered above the heading](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/Dashboard%20page%20with%20notifications%20rendered%20above%20the%20heading.jpg?raw=true)
+
 ***
 
 ## Task 2: Notification Management
