@@ -65,6 +65,8 @@ _Laravel's built-in notification system was integrated into the project to handl
 
    _*Скриншот: таблица `notifications` в phpMyAdmin с уведомлениями*_
 
+![Notifications table in phpMyAdmin with rows for created and updated events](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/notifications%20table%20in%20phpMyAdmin%20with%20rows%20for%20created%20and%20updated%20events.jpg?raw=true)
+
 5. **Displayed Notifications on Dashboard**
 
    Notifications were retrieved using `auth()->user()->notifications` and displayed on the dashboard.
