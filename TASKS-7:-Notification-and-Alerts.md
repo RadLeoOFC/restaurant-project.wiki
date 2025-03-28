@@ -20,6 +20,8 @@ _Laravel's built-in notification system was integrated into the project to handl
 
    _*Скриншот: содержимое файла app/Notifications/ReservationNotification.php*_
 
+![Contents of ReservationNotification.php file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/contents%20of%20ReservationNotification.php%20file.jpg?raw=true)
+
 2. **Updated ReservationController**
 
    In the `ReservationController`, notifications were triggered during the `store`, `update`, and `destroy` actions using:
@@ -31,6 +33,12 @@ _Laravel's built-in notification system was integrated into the project to handl
    _*Screenshot: ReservationController.php with notification logic in store/update/destroy*_
 
    _*Скриншот: файл ReservationController.php с уведомлениями в store/update/destroy*_
+
+![Reservation Controller.php with notification logic in method store()](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/Reservation%20Controller.php%20with%20notification%20logic%20in%20method%20store().jpg?raw=true)
+
+![ReservationController.php with notification logic in update()](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/ReservationController.php%20with%20notification%20logic%20in%20update().jpg?raw=true)
+
+![ReservationController.php with notification logic in method destroy()](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/ReservationController.php%20with%20notification%20logic%20in%20method%20destroy().jpg?raw=true)
 
 3. **Generated Notification Table**
 
