@@ -70,15 +70,23 @@ _Screenshot 9: Create customer form_
 
 ![Create customer form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Create%20customer%20form.jpg?raw=true)
 
+_Screenshot 10: Customer was created 
+
 ![Customer was created](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20was%20created.jpg?raw=true)
 
-_Screenshot 10:_ Edit customer form_
+_Screenshot 11: Edit customer form_
 
 ![Edit customer form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Edit%20customer%20form.jpg?raw=true)
 
+_Screenshot 12: Customer was updated
+
 ![Customer was updated](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20was%20updated.jpg?raw=true)
 
+_Screenshot 13: Warning before deletion of customer
+
 ![Warning before deletion of customer](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Warning%20before%20deletion%20of%20customer.jpg?raw=true)
+
+_Screenshot 14: Customer was deleted
 
 ![Customer was deleted](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Customer%20was%20deleted.jpg?raw=true)
 
@@ -88,15 +96,22 @@ _Screenshot 10:_ Edit customer form_
 
 The `reservations` table was updated to include a `customer_id` foreign key. The `Reservation` model was updated to define the `customer()` relationship. The `ReservationController` and related views were refactored to use `customer_id` instead of manual `customer_name` and `contact` inputs.
 
-_Screenshot 11: Successful migration with `customer_id` foreign key_ 
+_Screenshot 15: Successful migration with `customer_id` foreign key_ 
 
 ![Successful migration with customer_id foreign key](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Successful%20migration%20with%20customer_id%20foreign%20key.jpg?raw=true)
  
-_Screenshot 5: Reservation model with `customer()` relationship_
+_Screenshot 16: Reservation model with `customer()` relationship_
 
 ![Reservation model with customer() relationship.jpg](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Reservation%20model%20with%20%20customer()%20relationship.jpg?raw=true)
 
 ***
+
+## GitHab push
+
+![Successful push to GitHab](https://github.com/MariaGena/Images-for-second-progect/blob/main/task6/Successful%20push%20to%20GitHab.jpg?raw=true)
+
+***
+
 
 ## Conclusion
 
