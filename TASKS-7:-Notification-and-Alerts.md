@@ -53,6 +53,10 @@ _Laravel's built-in notification system was integrated into the project to handl
 
    _*Скриншот: файл миграции и таблица `notifications` в phpMyAdmin*_
 
+![migration notifications file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/migration%20notifications%20file.jpg?raw=true)
+
+![phpMyAdmin table notifications](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/phpMyAdmin%20table%20notifications.jpg?raw=true)
+
 4. **Verified Notification Triggering**
 
    Notifications appeared in the database after creating and updating reservations.
