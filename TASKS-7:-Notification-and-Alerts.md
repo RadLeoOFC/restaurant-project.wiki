@@ -156,6 +156,8 @@ _Created a system to manage multilingual notification templates._
 
    _*Скриншот: контроллер с методом getNotificationMessage и его использованием*_
 
+![Controller showing getNotificationMessage method usage](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/controller%20showing%20getNotificationMessage%20method%20usage.jpg?raw=true)
+
 ***
 
 ## Conclusion
