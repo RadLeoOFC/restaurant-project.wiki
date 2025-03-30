@@ -97,6 +97,10 @@ _Created a system to manage multilingual notification templates._
 
    _*Скриншот: модель NotificationTemplate.php и структура миграции*_
 
+![NotificationTemplate migration structure](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/NotificationTemplate%20migration%20structure.jpg?raw=true)
+
+![NotificationTemplate.php model](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/NotificationTemplate.php%20model.jpg?raw=true)
+
 2. **Defined Migration Structure**
 
    Table included fields: `key`, `language_code`, `title`, `body`.
@@ -104,6 +108,8 @@ _Created a system to manage multilingual notification templates._
    _*Screenshot: phpMyAdmin table structure for notification_templates*_
 
    _*Скриншот: структура таблицы notification_templates в phpMyAdmin*_
+
+![phpMyAdmin table structure for notification_templates](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/phpMyAdmin%20table%20structure%20for%20notification_templates.jpg?raw=true)
 
 3. **Built CRUD Interface**
 
