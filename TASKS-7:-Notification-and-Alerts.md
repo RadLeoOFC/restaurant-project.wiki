@@ -134,7 +134,7 @@ _Created a system to manage multilingual notification templates._
 
    _*Скриншот: список шаблонов с кнопками редактирования и удаления*_
 
-![List of templates with edit and delete buttons](![List of templates with edit and delete buttons](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/List%20of%20templates%20with%20edit%20and%20delete%20buttons.jpg?raw=true)
+![List of templates with edit and delete buttons](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/List%20of%20templates%20with%20edit%20and%20delete%20buttons.jpg?raw=true)
 
 4. **Multilingual Notification Support**
 
