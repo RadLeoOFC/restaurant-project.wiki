@@ -140,6 +140,12 @@ _Screenshot: controller showing getNotificationMessage method usage_
 
 ![Controller showing getNotificationMessage method usage](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/controller%20showing%20getNotificationMessage%20method%20usage.jpg?raw=true)
 
+
+
+![Multi Language interface in UI (bg)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/Multi%20Language%20interface%20in%20UI%20(bg).jpg?raw=true)
+
+![Multi Language interface in the UI (bg)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/Multi%20Language%20interface%20in%20the%20UI%20(bg).jpg?raw=true)
+
 ***
 
 ## Conclusion
