@@ -59,6 +59,8 @@ When the user selects a language, it is stored in the session and applied on the
 _Screenshot: Language selector in header_  
 _Скриншот: выпадающий список языков в верхней панели_
 
+![Language selector in header](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Language%20selector%20in%20header.jpg?raw=true)
+
 ### Step 2: Middleware for Language Persistence
 Middleware `SetAppLocale` was created to persist the language selection across the session.  
 It also switches to the customer's `preferred_language` during reservation creation.
@@ -66,11 +68,17 @@ It also switches to the customer's `preferred_language` during reservation creat
 _Screenshot: Middleware logic that sets the app locale_  
 _Скриншот: логика middleware, которая устанавливает язык приложения_
 
+![Middleware logic that sets the app locale](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Middleware%20logic%20that%20sets%20the%20app%20locale.jpg?raw=true)
+
 ### Step 3: Customer Language Selection
 The customer creation form includes a dropdown populated with available languages from the database.
 
 _Screenshot: Customer creation form with language selection_  
 _Скриншот: форма создания клиента с выпадающим списком языков_
+
+![Customer creation form with language selection](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Customer%20creation%20form%20with%20language%20selection.jpg?raw=true)
+
+![The selected language is saved in the `preferred_language` column of the `customers` table](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/The%20selected%20language%20is%20saved%20in%20the%20%60preferred_language%60%20column%20of%20the%20%60customers%60%20table.jpg?raw=true)
 
 The selected language is saved in the `preferred_language` column of the `customers` table.
 
@@ -83,6 +91,12 @@ If a customer has `preferred_language = bg`, and templates exist for `bg`, the n
 
 _Screenshot: Dashboard with Bulgarian and default messages_  
 _Скриншот: дашборд с уведомлениями на болгарском и по умолчанию_
+
+![Reservation of desk by customer that selected bulgarian language](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Reservation%20of%20desk%20by%20customer%20that%20selected%20bulgarian%20language.jpg?raw=true)
+
+![Reservation of desk by customer that selected bulgarian language](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Reservation%20of%20desk%20%20by%20%20customer%20%20that%20selected%20bulgarian%20language.jpg?raw=true)
+
+![Dashboard with Bulgarian message](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Dashboard%20with%20Bulgarian%20message.jpg?raw=true)
 
 If a template does not exist for the chosen language, a default message is shown.
 
