@@ -122,24 +122,6 @@ _Screenshot: list of templates with edit/delete buttons_
 
 4. **Multilingual Notification Support**
 
-   Text for notifications was dynamically fetched using:
-
-   ```php
-   private function getNotificationMessage($key)
-   {
-       $language = auth()->user()->preferred_language ?? 'en';
-       $template = NotificationTemplate::where('key', $key)
-           ->where('language_code', $language)
-           ->first();
-
-       return $template->body ?? ucfirst(str_replace('_', ' ', $key)) . '.';
-   }
-   ```
-
-_Screenshot: controller showing getNotificationMessage method usage_
-
-![Controller showing getNotificationMessage method usage](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/controller%20showing%20getNotificationMessage%20method%20usage.jpg?raw=true)
-
 _Screenshots: Multi Language interface in UI (en)_
 
 ![Multi Language interface in UI (en)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/Multi%20Language%20interface%20in%20UI%20(en).jpg?raw=true)
