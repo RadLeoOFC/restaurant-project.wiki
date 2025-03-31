@@ -154,6 +154,14 @@ _Screenshots: Multi Language interface in UI (bg)
 
 ***
 
+3. **GitHab push**
+
+_Screenshot: successful push to GitHab_
+
+![Successful push to GitHub](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/Successful%20push%20to%20GitHub.jpg?raw=true)
+
+***
+
 ## Conclusion
 
 The notification system is successfully integrated, providing feedback for all key reservation actions (creation, update, cancellation). A dedicated CRUD interface was built for managing multilingual notification templates, allowing customization and localization of messages. This setup lays a strong foundation for extending notification logic and multi-language support in future tasks.
