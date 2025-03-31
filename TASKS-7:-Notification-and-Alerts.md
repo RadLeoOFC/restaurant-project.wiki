@@ -16,7 +16,7 @@ _Laravel's built-in notification system was integrated into the project to handl
    php artisan make:notification ReservationNotification
    ```
 
-   _Screenshot: contents of app/Notifications/ReservationNotification.php_
+_Screenshot: contents of app/Notifications/ReservationNotification.php_
 
 ![Contents of ReservationNotification.php file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/contents%20of%20ReservationNotification.php%20file.jpg?raw=true)
 
@@ -28,7 +28,7 @@ _Laravel's built-in notification system was integrated into the project to handl
    $user->notify(new ReservationNotification(...));
    ```
 
-   _Screenshot: ReservationController.php with notification logic in store/update/destroy_
+_Screenshot: ReservationController.php with notification logic in store/update/destroy_
 
 
 ![Reservation Controller.php with notification logic in method store()](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/Reservation%20Controller.php%20with%20notification%20logic%20in%20method%20store().jpg?raw=true)
@@ -46,7 +46,7 @@ _Laravel's built-in notification system was integrated into the project to handl
    php artisan migrate
    ```
 
-   _Screenshot: migration file and phpMyAdmin table `notifications`_
+_Screenshot: migration file and phpMyAdmin table `notifications`_
 
 ![migration notifications file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/migration%20notifications%20file.jpg?raw=true)
 
@@ -56,7 +56,7 @@ _Laravel's built-in notification system was integrated into the project to handl
 
    Notifications appeared in the database after creating and updating reservations.
 
-   _Screenshot: `notifications` table in phpMyAdmin with rows for created/updated events_
+_Screenshot: `notifications` table in phpMyAdmin with rows for created/updated events_
 
 ![Notifications table in phpMyAdmin with rows for created and updated events](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/notifications%20table%20in%20phpMyAdmin%20with%20rows%20for%20created%20and%20updated%20events.jpg?raw=true)
 
@@ -64,7 +64,7 @@ _Laravel's built-in notification system was integrated into the project to handl
 
    Notifications were retrieved using `auth()->user()->notifications` and displayed on the dashboard.
 
-   _Screenshot: dashboard page with notifications rendered above the heading_
+_Screenshot: dashboard page with notifications rendered above the heading_
 
 
 ![Dashboard page with notifications rendered above the heading](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/Dashboard%20page%20with%20notifications%20rendered%20above%20the%20heading.jpg?raw=true)
@@ -85,7 +85,7 @@ _Created a system to manage multilingual notification templates._
    php artisan make:model NotificationTemplate -mcr
    ```
 
-   _Screenshot: contents of NotificationTemplate.php and migration structure_
+_Screenshot: contents of NotificationTemplate.php and migration structure_
 
 ![NotificationTemplate migration structure](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/NotificationTemplate%20migration%20structure.jpg?raw=true)
 
@@ -95,7 +95,7 @@ _Created a system to manage multilingual notification templates._
 
    Table included fields: `key`, `language_code`, `title`, `body`.
 
-   _Screenshot: phpMyAdmin table structure for notification_templates_
+_Screenshot: phpMyAdmin table structure for notification_templates_
 
 ![phpMyAdmin table structure for notification_templates](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/phpMyAdmin%20table%20structure%20for%20notification_templates.jpg?raw=true)
 
@@ -106,16 +106,16 @@ _Created a system to manage multilingual notification templates._
    - `create.blade.php` for creation
    - `edit.blade.php` for editing
 
-   _Screenshot: form to create a notification template_
+_Screenshot: form to create a notification template_
 
 
 ![Form to create a notification template](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/Form%20to%20create%20a%20notification%20template.jpg?raw=true)
 
-   _Screenshot: form to edit a notification template_
+_Screenshot: form to edit a notification template_
 
 ![Form to edit a notification template](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/Form%20to%20edit%20a%20notification%20template.jpg?raw=true)
 
-   _Screenshot: list of templates with edit/delete buttons_
+_Screenshot: list of templates with edit/delete buttons_
 
 
 ![List of templates with edit and delete buttons](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/List%20of%20templates%20with%20edit%20and%20delete%20buttons.jpg?raw=true)
@@ -136,7 +136,7 @@ _Created a system to manage multilingual notification templates._
    }
    ```
 
-   _Screenshot: controller showing getNotificationMessage method usage_
+_Screenshot: controller showing getNotificationMessage method usage_
 
 ![Controller showing getNotificationMessage method usage](https://github.com/MariaGena/Images-for-second-progect/blob/main/task7/controller%20showing%20getNotificationMessage%20method%20usage.jpg?raw=true)
 
