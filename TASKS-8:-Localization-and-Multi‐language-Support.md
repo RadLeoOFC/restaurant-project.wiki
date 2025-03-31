@@ -25,20 +25,28 @@ All CRUD routes were defined using `Route::resource('languages', LanguageControl
 ### Step 4: Language Views
 Three Blade views were developed for user interaction:
 
-- _languages/index.blade.php_ – Displays the list of all languages with options to add, edit, or delete.
 
-  _Screenshot: Language list interface with Edit/Delete options_  
-  _Скриншот: интерфейс списка языков с кнопками редактирования и удаления_
 
 - _languages/create.blade.php_ – A form for adding a new language.
 
   _Screenshot: Create language form_  
   _Скриншот: форма создания нового языка_
 
+![Create language form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Create%20language%20form.jpg?raw=true)
+
+- _languages/index.blade.php_ – Displays the list of all languages with options to add, edit, or delete.
+
+  _Screenshot: Language list interface with Edit/Delete options_  
+  _Скриншот: интерфейс списка языков с кнопками редактирования и удаления_
+
+![Language list interface with Edit and Delete options](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Language%20list%20interface%20with%20Edit%20and%20Delete%20options.jpg?raw=true)
+
 - _languages/edit.blade.php_ – A form for editing an existing language.
 
   _Screenshot: Edit language form_  
   _Скриншот: форма редактирования языка_
+
+![Edit language form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Edit%20language%20form.jpg?raw=true)
 
 ***
 
