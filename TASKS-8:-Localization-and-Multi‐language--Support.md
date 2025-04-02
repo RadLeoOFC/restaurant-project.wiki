@@ -128,8 +128,14 @@ The roles table dynamically translates `role_name` using the `translations` tabl
 _Screenshot: translations/index.blade.php_  
 _Скриншот: таблица переводов с ключами для ролей_
 
+![index.blade.php translations list](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/index.blade.php%20translations%20list.jpg?raw=true)
+
 _Screenshot: roles/index.blade.php with translated role names_  
 _Скриншот: таблица ролей с отображением переведённых названий_
+
+![roles index.blade.php with translated role names (EN)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/roles%20index.blade.php%20with%20translated%20role%20names%20(EN).jpg?raw=true)
+
+![roles index.blade.php with translated role names (RU)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/roles%20index.blade.php%20with%20translated%20role%20names%20(RU).jpg?raw=true)
 
 ***
 
