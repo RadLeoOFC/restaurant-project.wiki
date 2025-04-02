@@ -108,11 +108,19 @@ Desk statuses such as _available_, _occupied_, _selected_ are dynamically transl
 _Screenshot: desks/index.blade.php with status translations in RU and EN_  
 _Скриншот: таблица столов с переводом статусов на русском и английском_
 
+![Desks index.blade.php with status translations in EN.](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/desks%20index.blade.php%20with%20status%20translations%20in%20EN.jpg?raw=true)
+
+![Desks index.blade.php with status translations in RU](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/desks%20index.blade.php%20with%20status%20translations%20in%20RU.jpg?raw=true)
+
 ### Step 2: Reservation Status Translations
 Reservation statuses (_new_, _confirmed_, _cancelled_) are translated dynamically as well.
 
 _Screenshot: reservations/index.blade.php with status translations_  
 _Скриншот: таблица бронирований с переводами статусов_
+
+![Reservations index.blade.php with status translations](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/reservations%20index.blade.php%20with%20status%20translations.jpg?raw=true)
+
+![Reservations index.blade.php with status translations](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/reservations%20%20index.blade.php%20with%20status%20translations.jpg?raw=true)
 
 ### Step 3: Role Translation via Translations Table
 The roles table dynamically translates `role_name` using the `translations` table.
