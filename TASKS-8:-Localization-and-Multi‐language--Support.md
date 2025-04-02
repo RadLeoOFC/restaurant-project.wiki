@@ -27,22 +27,22 @@ Three Blade views were developed for user interaction:
 
 - _languages/create.blade.php_ – A form for adding a new language.
 
-  _Screenshot: Create language form_  
-  _Скриншот: форма создания нового языка_
+_Screenshot: Create language form_  
+
 
 ![Create language form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Create%20language%20form.jpg?raw=true)
 
 - _languages/index.blade.php_ – Displays the list of all languages with options to add, edit, or delete.
 
-  _Screenshot: Language list interface with Edit/Delete options_  
-  _Скриншот: интерфейс списка языков с кнопками редактирования и удаления_
+_Screenshot: Language list interface with Edit/Delete options_  
+
 
 ![Language list interface with Edit and Delete options](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Language%20list%20interface%20with%20Edit%20and%20Delete%20options.jpg?raw=true)
 
 - _languages/edit.blade.php_ – A form for editing an existing language.
 
-  _Screenshot: Edit language form_  
-  _Скриншот: форма редактирования языка_
+_Screenshot: Edit language form_  
+
 
 ![Edit language form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Edit%20language%20form.jpg?raw=true)
 
@@ -55,7 +55,7 @@ A language dropdown was added to the header layout.
 When the user selects a language, it is stored in the session and applied on the next page load.
 
 _Screenshot: Language selector in header_  
-_Скриншот: выпадающий список языков в верхней панели_
+
 
 ![Language selector in header](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Language%20selector%20in%20header.jpg?raw=true)
 
@@ -64,7 +64,7 @@ Middleware `SetAppLocale` was created to persist the language selection across t
 It also switches to the customer's `preferred_language` during reservation creation.
 
 _Screenshot: Middleware logic that sets the app locale_  
-_Скриншот: логика middleware, которая устанавливает язык приложения_
+
 
 ![Middleware logic that sets the app locale](https://github.com/MariaGena/Images-for-second-progect/raw/main/task8/Middleware%20logic%20that%20sets%20the%20app%20locale.jpg?raw=true)
 
@@ -72,7 +72,7 @@ _Скриншот: логика middleware, которая устанавлив�
 The customer creation form includes a dropdown populated with available languages from the database.
 
 _Screenshot: Customer creation form with language selection_  
-_Скриншот: форма создания клиента с выпадающим списком языков_
+
 
 ![Customer creation form with language selection](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Customer%20creation%20form%20with%20language%20selection.jpg?raw=true)
 
@@ -88,7 +88,7 @@ The selected language is saved in the `preferred_language` column of the `custom
 If a customer has `preferred_language = bg`, and templates exist for `bg`, the notification appears in Bulgarian.
 
 _Screenshot: Dashboard with Bulgarian and default messages_  
-_Скриншот: дашборд с уведомлениями на болгарском и по умолчанию_
+
 
 ![Dashboard with Bulgarian and default messages](https://github.com/MariaGena/Images-for-second-progect/raw/main/task8/Reservation%20of%20desk%20by%20customer%20that%20selected%20bulgarian%20language.jpg?raw=true)
 
@@ -106,7 +106,7 @@ If a template does not exist for the chosen language, a default message is shown
 Desk statuses such as _available_, _occupied_, _selected_ are dynamically translated using Laravel localization files.
 
 _Screenshot: desks/index.blade.php with status translations in RU and EN_  
-_Скриншот: таблица столов с переводом статусов на русском и английском_
+
 
 ![Desks index.blade.php with status translations in EN.](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/desks%20index.blade.php%20with%20status%20translations%20in%20EN.jpg?raw=true)
 
@@ -116,7 +116,7 @@ _Скриншот: таблица столов с переводом стату�
 Reservation statuses (_new_, _confirmed_, _cancelled_) are translated dynamically as well.
 
 _Screenshot: reservations/index.blade.php with status translations_  
-_Скриншот: таблица бронирований с переводами статусов_
+
 
 ![Reservations index.blade.php with status translations](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/reservations%20index.blade.php%20with%20status%20translations.jpg?raw=true)
 
