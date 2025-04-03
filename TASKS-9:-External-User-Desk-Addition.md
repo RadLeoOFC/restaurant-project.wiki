@@ -81,13 +81,15 @@ _Screenshot: Create form for external desk_
 
 _Скриншот: Форма добавления внешнего стола_
 
-
+![Create form for external desk](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Create%20form%20for%20external%20desk.jpg?raw=true)
 
 _Use: external-desks-create.png_
 
 _Screenshot: Edit form for external desk_
 
 _Скриншот: Форма редактирования внешнего стола_
+
+![Edit form for external desk](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Edit%20form%20for%20external%20desk.jpg?raw=true)
 
 _Use: external-desks-edit.png_
 
