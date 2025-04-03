@@ -112,6 +112,8 @@ _Screenshot: External desk on map with unique styling and blue background_
 
 _Скриншот: Внешний стол на карте с уникальным стилем и синим фоном_
 
+![External desks on map with unique styling and blue background](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/External%20desks%20on%20map%20with%20unique%20styling%20and%20blue%20background.jpg?raw=true)
+
 _Use: desk-map-blue-external.png_
 
 ***
