@@ -31,6 +31,12 @@ _Screenshot: Terminal command for creating model and migration_
 
 _Скриншот: Команда терминала для создания модели и миграции_
 
+![Terminal command for creating model and migration](https://github.com/MariaGena/Images-for-second-progect/blob/main/task9/Terminal%20command%20for%20creating%20model%20and%20migration.jpg?raw=true)
+
+![External desks migration file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task9/External%20desks%20migration%20file.jpg?raw=true)
+
+![ExternalDesk model file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task9/ExternalDesk%20model%20file.jpg?raw=true)
+
 ***
 
 ### Step 2: Add CRUD Functionality
@@ -48,6 +54,8 @@ Routes added in `web.php`:
 ```php
 Route::resource('external-desks', ExternalDeskController::class);
 ```
+
+
 
 _Screenshot: List of external desks with Add, Edit, Delete actions_
 
