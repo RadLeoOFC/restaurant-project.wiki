@@ -1,0 +1,134 @@
+
+# External Desk Feature Implementation Report
+
+## Task 1: External Desk Functionality
+
+### Step 1: Create Model and Migration
+
+A model `ExternalDesk` was created using the Artisan command:
+
+```
+php artisan make:model ExternalDesk -m
+```
+
+Fields added to the migration:
+
+- `id`
+- `name` (string)
+- `capacity` (integer)
+- `status` (enum: available, occupied, selected)
+- `coordinates_x` (float)
+- `coordinates_y` (float)
+- `timestamps`
+
+Migration applied with:
+
+```
+php artisan migrate
+```
+
+_Screenshot: Terminal command for creating model and migration_
+
+_Скриншот: Команда терминала для создания модели и миграции_
+
+***
+
+### Step 2: Add CRUD Functionality
+
+A controller was generated:
+
+```
+php artisan make:controller ExternalDeskController --resource
+```
+
+Implemented full CRUD methods: `index`, `create`, `store`, `edit`, `update`, `destroy`. Form validation added in `store` and `update` methods.
+
+Routes added in `web.php`:
+
+```php
+Route::resource('external-desks', ExternalDeskController::class);
+```
+
+_Screenshot: List of external desks with Add, Edit, Delete actions_
+
+_Скриншот: Список внешних столов с действиями Добавить, Редактировать, Удалить_
+
+_Use: external-desks-index.png_
+
+***
+
+### Step 3: Blade Templates for External Desks
+
+Three templates were implemented:
+
+- `index.blade.php` - Displays table with external desks
+- `create.blade.php` - Form to add new external desk
+- `edit.blade.php` - Form to update existing desk
+
+Fields used: name, capacity, coordinates, status.
+
+_Screenshot: Create form for external desk_
+
+_Скриншот: Форма добавления внешнего стола_
+
+_Use: external-desks-create.png_
+
+_Screenshot: Edit form for external desk_
+
+_Скриншот: Форма редактирования внешнего стола_
+
+_Use: external-desks-edit.png_
+
+***
+
+## Task 2: External Desk Visuals
+
+### Step 1: Distinct Styling
+
+In `map.blade.php`, the external desks were rendered using a dedicated loop. Styling applied:
+
+- Blue background: `#2196F3`
+- Dashed white border
+- Custom class: `.external-desk`
+- Disabled drag-and-drop functionality
+- Default cursor
+- Colored border per status (green, red, orange)
+
+_Screenshot: External desk on map with unique styling and blue background_
+
+_Скриншот: Внешний стол на карте с уникальным стилем и синим фоном_
+
+_Use: desk-map-blue-external.png_
+
+***
+
+### Step 2: Limited Functionality
+
+Compared to regular desks, external desks have:
+
+- No drag-and-drop interaction
+- No modal editing via map click
+- No inline actions
+- Pure visual presence on the map only
+
+Functionality differences confirmed.
+
+_Screenshot: Regular desks are editable on map, external desks are static_
+
+_Скриншот: Обычные столы редактируемы на карте, внешние — статичны_
+
+_Use: desk-map-interaction-difference.png_
+
+***
+
+## Conclusion
+
+The implementation meets both functional and visual requirements:
+
+- External desks are handled independently via full CRUD
+- They are clearly visually distinguished
+- They do not support map-based interactions like regular desks
+- Status update is reflected through border color only (not background)
+
+The feature respects the project's modular structure and adheres to Laravel best practices.
+
