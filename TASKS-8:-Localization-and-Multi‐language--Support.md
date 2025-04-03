@@ -55,7 +55,6 @@ When the user selects a language, it is stored in the session and applied on the
 
 _Screenshot: Language selector in header_  
 
-
 ![Language selector in header](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Language%20selector%20in%20header.jpg?raw=true)
 
 ### Step 2: Middleware for Language Persistence
@@ -63,7 +62,6 @@ Middleware `SetAppLocale` was created to persist the language selection across t
 It also switches to the customer's `preferred_language` during reservation creation.
 
 _Screenshot: Middleware logic that sets the app locale_  
-
 
 ![Middleware logic that sets the app locale](https://github.com/MariaGena/Images-for-second-progect/raw/main/task8/Middleware%20logic%20that%20sets%20the%20app%20locale.jpg?raw=true)
 
