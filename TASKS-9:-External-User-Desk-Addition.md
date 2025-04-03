@@ -133,6 +133,12 @@ _Screenshot: Regular desks are editable on map, external desks are static_
 
 _Скриншот: Обычные столы редактируемы на карте, внешние — статичны_
 
+![Regular desks are editable on map, external desks are static](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Regular%20desks%20are%20editable%20on%20map,%20external%20desks%20are%20static.jpg?raw=true)
+
+![Regular desks are editable on map, external desks are static](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Regular%20desks%20are%20editable%20on%20map,%20%20external%20desks%20are%20static.jpg?raw=true)
+
+![Regular desks are editable on map, external desks are static](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Regular%20desks%20are%20editable%20%20on%20%20map,%20%20external%20desks%20are%20static.jpg?raw=true)
+
 _Use: desk-map-interaction-difference.png_
 
 ***
