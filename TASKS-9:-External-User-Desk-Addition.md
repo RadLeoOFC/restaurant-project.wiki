@@ -58,7 +58,7 @@ Route::resource('external-desks', ExternalDeskController::class);
 
 _Screenshot: List of external desks with Add, Edit, Delete actions_
 
-_Скриншот: Список внешних столов с действиями Добавить, Редактировать, Удалить_
+
 
 ![List of external desks with Add, Edit, Delete actions](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/List%20of%20external%20desks%20with%20Add,%20Edit,%20Delete%20actions.jpg?raw=true)
 
