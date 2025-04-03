@@ -128,9 +128,7 @@ Compared to regular desks, external desks have:
 
 Functionality differences confirmed.
 
-_Screenshot: Regular desks are editable on map, external desks are static_
-
-
+_Screenshots: Regular desks are editable on map, external desks are static_
 
 ![Regular desks are editable on map, external desks are static](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Regular%20desks%20are%20editable%20on%20map,%20external%20desks%20are%20static.jpg?raw=true)
 
@@ -138,7 +136,21 @@ _Screenshot: Regular desks are editable on map, external desks are static_
 
 ![Regular desks are editable on map, external desks are static](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Regular%20desks%20are%20editable%20%20on%20%20map,%20%20external%20desks%20are%20static.jpg?raw=true)
 
+![Regular desks are editable on map, external desks are static](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Regular%20%20desks%20%20are%20editable%20on%20map,%20external%20desks%20are%20static.jpg?raw=true)
+
+![Regular desks are editable on map, external desks are static (Desk editing window)](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Regular%20%20desks%20%20are%20%20editable%20%20on%20%20map,%20%20%20external%20%20desks%20%20are%20%20static%20(Desk%20editing%20window).jpg?raw=true)
+
+![Regular desks are editable on map, external desks are static](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Regular%20%20desks%20%20are%20%20editable%20%20on%20map,%20%20external%20%20desks%20%20are%20%20static.jpg?raw=true)
+
 _Use: desk-map-interaction-difference.png_
+
+
+***
+## GitHab push
+
+_Screenshots: Successful push to GitHab_
+
+![Successful push to GitHab](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Successful%20push%20to%20GitHab.jpg?raw=true)
 
 ***
 
