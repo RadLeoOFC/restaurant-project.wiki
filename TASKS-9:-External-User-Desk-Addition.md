@@ -78,7 +78,7 @@ Fields used: name, capacity, coordinates, status.
 
 _Screenshot: Create form for external desk_
 
-_Скриншот: Форма добавления внешнего стола_
+
 
 ![Create form for external desk](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Create%20form%20for%20external%20desk.jpg?raw=true)
 
@@ -86,7 +86,7 @@ _Use: external-desks-create.png_
 
 _Screenshot: Edit form for external desk_
 
-_Скриншот: Форма редактирования внешнего стола_
+
 
 ![Edit form for external desk](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Edit%20form%20for%20external%20desk.jpg?raw=true)
 
@@ -109,7 +109,7 @@ In `map.blade.php`, the external desks were rendered using a dedicated loop. Sty
 
 _Screenshot: External desks on map with unique styling and blue background_
 
-_Скриншот: Внешний стол на карте с уникальным стилем и синим фоном_
+
 
 ![External desks on map with unique styling and blue background](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/External%20desks%20on%20map%20with%20unique%20styling%20and%20blue%20background.jpg?raw=true)
 
@@ -130,7 +130,7 @@ Functionality differences confirmed.
 
 _Screenshot: Regular desks are editable on map, external desks are static_
 
-_Скриншот: Обычные столы редактируемы на карте, внешние — статичны_
+
 
 ![Regular desks are editable on map, external desks are static](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/Regular%20desks%20are%20editable%20on%20map,%20external%20desks%20are%20static.jpg?raw=true)
 
