@@ -43,7 +43,6 @@ _Screenshot: Language list interface with Edit/Delete options_
 
 _Screenshot: Edit language form_  
 
-
 ![Edit language form](https://github.com/MariaGena/Images-for-second-progect/blob/main/task8/Edit%20language%20form.jpg?raw=true)
 
 ***
