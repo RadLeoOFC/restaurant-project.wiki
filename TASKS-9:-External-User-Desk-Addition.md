@@ -61,6 +61,8 @@ _Screenshot: List of external desks with Add, Edit, Delete actions_
 
 _Скриншот: Список внешних столов с действиями Добавить, Редактировать, Удалить_
 
+![List of external desks with Add, Edit, Delete actions](https://github.com/MariaGena/Images-for-second-progect/blob/main/Task9/List%20of%20external%20desks%20with%20Add,%20Edit,%20Delete%20actions.jpg?raw=true)
+
 _Use: external-desks-index.png_
 
 ***
@@ -78,6 +80,8 @@ Fields used: name, capacity, coordinates, status.
 _Screenshot: Create form for external desk_
 
 _Скриншот: Форма добавления внешнего стола_
+
+
 
 _Use: external-desks-create.png_
 
