@@ -29,7 +29,6 @@ php artisan migrate
 
 _Screenshot: Terminal command for creating model and migration_
 
-_Скриншот: Команда терминала для создания модели и миграции_
 
 ![Terminal command for creating model and migration](https://github.com/MariaGena/Images-for-second-progect/blob/main/task9/Terminal%20command%20for%20creating%20model%20and%20migration.jpg?raw=true)
 
