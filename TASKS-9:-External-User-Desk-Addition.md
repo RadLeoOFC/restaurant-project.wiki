@@ -108,7 +108,7 @@ In `map.blade.php`, the external desks were rendered using a dedicated loop. Sty
 - Default cursor
 - Colored border per status (green, red, orange)
 
-_Screenshot: External desk on map with unique styling and blue background_
+_Screenshot: External desks on map with unique styling and blue background_
 
 _Скриншот: Внешний стол на карте с уникальным стилем и синим фоном_
 
