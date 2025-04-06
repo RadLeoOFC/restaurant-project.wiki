@@ -1,0 +1,122 @@
+
+# Laravel Reservation Reporting System
+
+## _Task Overview_
+
+This project implements a reservation analytics and reporting system using Laravel, integrating Chart.js for dynamic chart visualization. It consists of two primary tasks:
+
+- _Task 1: Reporting Model_
+  - Reporting functionality for reservation data filtered by period (daily, weekly, monthly, yearly).
+  - CRUD interface for managing custom report templates.
+
+- _Task 2: Interactive Charts_
+  - Integration of Chart.js to visualize data.
+  - Dynamic filtering based on the selected period type.
+
+***
+
+## _1. Database Migrations and Models_
+
+### _Reservation Model and Migration_
+The `Reservation` model represents reservation data, with attributes such as `reservation_date`, `desk_id`, `customer_id`, and `status`.
+
+_Insert screenshot of `app/Models/Reservation.php`_  
+_**Скриншот модели Reservation**_
+
+_Insert screenshot of `database/migrations/xxxx_xx_xx_create_reservations_table.php`_  
+_**Скриншот миграции для таблицы reservations**_
+
+### _ReportTemplate Model and Migration_
+The `ReportTemplate` model manages templates for reusable filters.
+
+_Insert screenshot of `app/Models/ReportTemplate.php`_  
+_**Скриншот модели ReportTemplate**_
+
+_Insert screenshot of `database/migrations/xxxx_xx_xx_create_report_templates_table.php`_  
+_**Скриншот миграции для таблицы report_templates**_
+
+***
+
+## _2. Routes Setup_
+
+Routes were registered in the `web.php` and `api.php` files.
+
+### _Web Routes_
+- `/reports/{type}`: displays a chart for the given period.
+- `/report-templates`: routes for CRUD operations on report templates.
+
+_Insert screenshot of `routes/web.php`_  
+_**Скриншот маршрутов web.php**_
+
+### _API Routes_
+- `/api/chart-data`: returns JSON with chart data based on the requested type.
+
+_Insert screenshot of `routes/api.php`_  
+_**Скриншот маршрутов api.php**_
+
+***
+
+## _3. Controller Logic_
+
+### _ReportController_
+This controller handles data generation and chart responses.
+
+- `generate($type)`: displays the report chart.
+- `chartData(Request $request)`: returns reservation counts grouped by date.
+
+_Insert screenshot of `app/Http/Controllers/ReportController.php`_  
+_**Скриншот контроллера ReportController**_
+
+### _ReportTemplateController_
+Handles creation, editing, and deletion of report templates.
+
+_Insert screenshot of `app/Http/Controllers/ReportTemplateController.php`_  
+_**Скриншот контроллера ReportTemplateController**_
+
+***
+
+## _4. Blade View - Report Chart Page_
+
+The main Blade view at `resources/views/reports/show.blade.php` renders a dropdown to select period and a canvas element for the Chart.js visualization.
+
+- Uses JavaScript to dynamically fetch and update chart data.
+- Chart styling is handled with custom CSS.
+
+_Insert screenshot of `resources/views/reports/show.blade.php`_  
+_**Скриншот Blade-шаблона с графиком**_
+
+_Additional screenshots showing how the chart appears in the browser with the data loaded._
+
+***
+
+## _5. Blade View - Report Templates Management_
+
+Located at `resources/views/report_templates/index.blade.php`, this view displays a list of templates with the ability to edit or delete them.
+
+_Insert screenshot of `resources/views/report_templates/index.blade.php`_  
+_**Скриншот Blade-шаблона управления шаблонами**_
+
+***
+
+## _6. Chart.js Integration_
+
+The line chart in the report is rendered using Chart.js with customized options:
+- Responsive layout
+- Dynamic labels and datasets
+- Period selection dropdown triggers updates
+
+_Insert screenshot of a visible Chart.js graph in browser_  
+_**Скриншот готового графика в интерфейсе**_
+
+***
+
+## _7. Color Customization (Business Requirement)_
+
+The reservation chart was styled to maintain a consistent **blue fill** for the data, while external table status is only reflected through **border color**, not the fill color.
+
+***
+
+## _Conclusion_
+
+This Laravel application successfully implements a modular and extensible reservation reporting system with interactive visualization and reusable template features. The architecture is clean, with separation between models, controllers, views, and API logic, ensuring scalability and ease of maintenance.
+
