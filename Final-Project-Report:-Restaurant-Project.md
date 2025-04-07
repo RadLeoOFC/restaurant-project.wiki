@@ -56,15 +56,58 @@ All 10 tasks outlined for the educational internship project have been successfu
 
 ***
 
+## Additional Achievements
+
+### Docker & Deployment Setup
+- Dockerfile and docker-compose were added for containerized development.
+- Simplified project setup and environment consistency.
+
+### Deploying to AWS
+- Application successfully deployed to an AWS EC2 instance.
+- Public access enabled via specified port.
+
+### Admin Credentials for the Application on AWS Server
+
+The application is deployed and accessible at:
+
+- [http://13.51.156.86:8080/register](http://13.51.156.86:8080/register)
+- [http://13.51.156.86:8080/memberships](http://13.51.156.86:8080/memberships)
+
+**Admin Login Credentials:**  
+_Email (Username):_ admin@example.com  
+_Password:_  
+
+These credentials can be used to log in as an administrator and manage the application.
+
+***
+
 ## Project Documentation
 
-The `README.md` provides installation instructions, feature overview, and architecture details:
-- [View README](https://github.com/RadLeoOFC/restaurant-project/blob/master/README.md)
+The `README.md` provides installation instructions, feature overview, and architecture details:  
+- [View README](https://github.com/RadLeoFC/restaurant-project/blob/master/README.md)
 
 ***
 
 ## Conclusion
 
-The Restaurant Project effectively demonstrates full-stack development skills using Laravel, from user management to real-time interactive UI elements and reporting tools. The modular task structure ensured focused development across different components, resulting in a robust and extensible application suitable for real-world deployment in the hospitality industry.
+### Technical Skills Demonstrated
+- Laravel application development using MVC principles
+- RESTful CRUD implementations and real-time interactivity via JavaScript and AJAX
+- Responsive frontend design with CSS Grid and Flexbox
+- Authentication, roles, and access control logic
+
+### DevOps and Deployment
+- Docker setup for local development and environment parity
+- Real-world deployment experience using AWS
+
+### System Features and Functionality
+- Interactive desk reservation map
+- Customer and reservation management
+- Multi-language notifications and dynamic language switching
+- Analytics dashboard with Chart.js integration
+
+### Outcome
+- This project is an educational demonstration of Laravel development practices.
+- While it was developed in an internship context, its results may serve as a foundation for real-world restaurant reservation systems or similar interactive web applications.
 
 ***
