@@ -64,7 +64,9 @@ Handles creation, editing, and deletion of report templates.
 _Insert screenshot of `app/Http/Controllers/ReportTemplateController.php`_  
 _**Скриншот контроллера ReportTemplateController**_
 
+![Screenshot of the ReportTemplateController file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20of%20the%20ReportTemplateController%20file.jpg?raw=true)
 
+![Screenshot of the ReportTemplateController file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20of%20%20the%20ReportTemplateController%20file.jpg?raw=true)
 
 ***
 
