@@ -105,6 +105,12 @@ Located at `resources/views/report_templates/index.blade.php`, this view display
 _Insert screenshot of `resources/views/report_templates/index.blade.php`_  
 _**Скриншот Blade-шаблона управления шаблонами**_
 
+![Screenshot of the report template management form (creation form)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20of%20the%20report%20template%20management%20form%20(creation%20form).jpg?raw=true)
+
+![Screenshot of the report template management form (report tamplates list)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20of%20the%20report%20template%20management%20form%20(report%20tamplates%20list).jpg?raw=true)
+
+![Screenshot of the report template management form (edit form)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20of%20the%20report%20template%20management%20form%20(edit%20form).jpg?raw=true)
+
 ***
 
 ## _6. Chart.js Integration_
