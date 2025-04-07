@@ -17,23 +17,18 @@ This project implements a reservation analytics and reporting system using Larav
 
 ## _1. Database Migrations and Models_
 
-### _Reservation Model and Migration_
-The `Reservation` model represents reservation data, with attributes such as `reservation_date`, `desk_id`, `customer_id`, and `status`.
-
-_Insert screenshot of `app/Models/Reservation.php`_  
-_**Скриншот модели Reservation**_
-
-_Insert screenshot of `database/migrations/xxxx_xx_xx_create_reservations_table.php`_  
-_**Скриншот миграции для таблицы reservations**_
-
 ### _ReportTemplate Model and Migration_
 The `ReportTemplate` model manages templates for reusable filters.
 
 _Insert screenshot of `app/Models/ReportTemplate.php`_  
 _**Скриншот модели ReportTemplate**_
 
+![ReportTemplate.php model file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/ReportTemplate.php%20model%20file.jpg?raw=true)
+
 _Insert screenshot of `database/migrations/xxxx_xx_xx_create_report_templates_table.php`_  
 _**Скриншот миграции для таблицы report_templates**_
+
+![Report Templates migration file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Report%20Templates%20Table%20migration%20file.jpg?raw=true)
 
 ***
 
@@ -48,11 +43,7 @@ Routes were registered in the `web.php` and `api.php` files.
 _Insert screenshot of `routes/web.php`_  
 _**Скриншот маршрутов web.php**_
 
-### _API Routes_
-- `/api/chart-data`: returns JSON with chart data based on the requested type.
-
-_Insert screenshot of `routes/api.php`_  
-_**Скриншот маршрутов api.php**_
+![Routes for reports](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Routes%20for%20reports.jpg?raw=true)
 
 ***
 
@@ -72,6 +63,8 @@ Handles creation, editing, and deletion of report templates.
 
 _Insert screenshot of `app/Http/Controllers/ReportTemplateController.php`_  
 _**Скриншот контроллера ReportTemplateController**_
+
+
 
 ***
 
