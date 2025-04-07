@@ -123,6 +123,8 @@ The line chart in the report is rendered using Chart.js with customized options:
 _Insert screenshot of a visible Chart.js graph in browser_  
 _**Скриншот готового графика в интерфейсе**_
 
+![Insert screenshot of a visible Chart.js graph in browser](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Insert%20screenshot%20of%20a%20visible%20Chart.js%20graph%20in%20browser.jpg?raw=true)
+
 ***
 
 ## _7. Color Customization (Business Requirement)_
