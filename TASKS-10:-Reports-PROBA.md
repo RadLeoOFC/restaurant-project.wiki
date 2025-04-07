@@ -86,6 +86,14 @@ The main Blade view at `resources/views/reports/show.blade.php` renders a dropdo
 _Insert screenshot of `resources/views/reports/show.blade.php`_  
 _**Скриншот Blade-шаблона с графиком**_
 
+![Screenshot showing how the chart appears in the browser with the data loaded (Daily)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20showing%20how%20the%20chart%20appears%20in%20the%20browser%20with%20the%20data%20loaded%20(Daily).jpg?raw=true)
+
+![Additional screenshot showing how the chart appears in the browser with the data loaded. (Weekly)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Additional%20screenshot%20showing%20how%20the%20chart%20appears%20in%20the%20browser%20with%20the%20data%20loaded.%20(Weekly).jpg?raw=true)
+
+![Additional screenshot showing how the chart appears in the browser with the data loaded. (Monthly)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Additional%20screenshot%20showing%20how%20the%20chart%20appears%20in%20the%20browser%20with%20the%20data%20loaded.%20(Monthly).jpg?raw=true)
+
+![Additional screenshot showing how the chart appears in the browser with the data loaded. (Yearly)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Additional%20screenshot%20showing%20how%20the%20chart%20appears%20in%20the%20browser%20with%20the%20data%20loaded.%20(Yearly).jpg?raw=true)
+
 _Additional screenshots showing how the chart appears in the browser with the data loaded._
 
 ***
