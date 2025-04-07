@@ -107,7 +107,6 @@ The `README.md` provides installation instructions, feature overview, and archit
 - Analytics dashboard with Chart.js integration
 
 ### Outcome
-- This project is an educational demonstration of Laravel development practices.
-- While it was developed in an internship context, its results may serve as a foundation for real-world restaurant reservation systems or similar interactive web applications.
+- This is an educational project, but its results can be used as a foundation for real-world restaurant reservation systems or extended into similar domain applications.
 
 ***
