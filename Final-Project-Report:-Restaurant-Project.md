@@ -84,7 +84,7 @@ These credentials can be used to log in as an administrator and manage the appli
 ## Project Documentation
 
 The `README.md` provides installation instructions, feature overview, and architecture details:  
-- [View README](https://github.com/RadLeoFC/restaurant-project/blob/master/README.md)
+- [View README](https://github.com/RadLeoOFC/restaurant-project/blob/master/README.md)
 
 ***
 
