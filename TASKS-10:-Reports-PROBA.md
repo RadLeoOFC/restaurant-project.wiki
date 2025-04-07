@@ -58,6 +58,12 @@ This controller handles data generation and chart responses.
 _Insert screenshot of `app/Http/Controllers/ReportController.php`_  
 _**Скриншот контроллера ReportController**_
 
+![Screenshot of the Report Controller file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20of%20the%20Report%20Controller%20file.jpg?raw=true)
+
+![Screenshot of the ReportController file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20of%20the%20ReportController%20file.jpg?raw=true)
+
+![Screenshot of the ReportController file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20%20of%20%20the%20%20ReportController%20%20file.jpg?raw=true)
+
 ### _ReportTemplateController_
 Handles creation, editing, and deletion of report templates.
 
