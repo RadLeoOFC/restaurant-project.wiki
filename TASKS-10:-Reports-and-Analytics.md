@@ -22,7 +22,6 @@ The `ReportTemplate` model manages templates for reusable filters.
 
 _Screenshot of `app/Models/ReportTemplate.php`_  
 
-
 ![ReportTemplate.php model file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/ReportTemplate.php%20model%20file.jpg?raw=true)
 
 
@@ -65,8 +64,7 @@ _Screenshot of `app/Http/Controllers/ReportController.php`_
 ### _ReportTemplateController_
 Handles creation, editing, and deletion of report templates.
 
-_Insert screenshot of `app/Http/Controllers/ReportTemplateController.php`_  
-_**Скриншот контроллера ReportTemplateController**_
+_Screenshot of `app/Http/Controllers/ReportTemplateController.php`_  
 
 ![Screenshot of the ReportTemplateController file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20of%20the%20ReportTemplateController%20file.jpg?raw=true)
 
@@ -81,8 +79,7 @@ The main Blade view at `resources/views/reports/show.blade.php` renders a dropdo
 - Uses JavaScript to dynamically fetch and update chart data.
 - Chart styling is handled with custom CSS.
 
-_Insert screenshot of `resources/views/reports/show.blade.php`_  
-_**Скриншот Blade-шаблона с графиком**_
+_Screenshot of `resources/views/reports/show.blade.php`_  
 
 ![Screenshot showing how the chart appears in the browser with the data loaded (Daily)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20showing%20how%20the%20chart%20appears%20in%20the%20browser%20with%20the%20data%20loaded%20(Daily).jpg?raw=true)
 
@@ -100,8 +97,7 @@ _Additional screenshots showing how the chart appears in the browser with the da
 
 Located at `resources/views/report_templates/index.blade.php`, this view displays a list of templates with the ability to edit or delete them.
 
-_Insert screenshot of `resources/views/report_templates/index.blade.php`_  
-_**Скриншот Blade-шаблона управления шаблонами**_
+_Screenshot of `resources/views/report_templates/index.blade.php`_  
 
 ![Screenshot of the report template management form (creation form)](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20of%20the%20report%20template%20management%20form%20(creation%20form).jpg?raw=true)
 
@@ -118,8 +114,7 @@ The line chart in the report is rendered using Chart.js with customized options:
 - Dynamic labels and datasets
 - Period selection dropdown triggers updates
 
-_Insert screenshot of a visible Chart.js graph in browser_  
-_**Скриншот готового графика в интерфейсе**_
+_Screenshot of a visible Chart.js graph in browser_  
 
 ![Insert screenshot of a visible Chart.js graph in browser](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Insert%20screenshot%20of%20a%20visible%20Chart.js%20graph%20in%20browser.jpg?raw=true)
 
