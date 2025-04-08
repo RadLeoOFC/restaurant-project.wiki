@@ -20,13 +20,13 @@ This project implements a reservation analytics and reporting system using Larav
 ### _ReportTemplate Model and Migration_
 The `ReportTemplate` model manages templates for reusable filters.
 
-_Insert screenshot of `app/Models/ReportTemplate.php`_  
-_**Скриншот модели ReportTemplate**_
+_Screenshot of `app/Models/ReportTemplate.php`_  
+
 
 ![ReportTemplate.php model file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/ReportTemplate.php%20model%20file.jpg?raw=true)
 
-_Insert screenshot of `database/migrations/xxxx_xx_xx_create_report_templates_table.php`_  
-_**Скриншот миграции для таблицы report_templates**_
+
+_Screenshot of `database/migrations/xxxx_xx_xx_create_report_templates_table.php`_  
 
 ![Report Templates migration file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Report%20Templates%20Table%20migration%20file.jpg?raw=true)
 
@@ -40,8 +40,7 @@ Routes were registered in the `web.php` and `api.php` files.
 - `/reports/{type}`: displays a chart for the given period.
 - `/report-templates`: routes for CRUD operations on report templates.
 
-_Insert screenshot of `routes/web.php`_  
-_**Скриншот маршрутов web.php**_
+_Screenshot of `routes/web.php`_  
 
 ![Routes for reports](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Routes%20for%20reports.jpg?raw=true)
 
@@ -55,8 +54,7 @@ This controller handles data generation and chart responses.
 - `generate($type)`: displays the report chart.
 - `chartData(Request $request)`: returns reservation counts grouped by date.
 
-_Insert screenshot of `app/Http/Controllers/ReportController.php`_  
-_**Скриншот контроллера ReportController**_
+_Screenshot of `app/Http/Controllers/ReportController.php`_  
 
 ![Screenshot of the Report Controller file](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Screenshot%20of%20the%20Report%20Controller%20file.jpg?raw=true)
 
