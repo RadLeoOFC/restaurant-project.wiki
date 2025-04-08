@@ -123,6 +123,15 @@ _Screenshot of a visible Chart.js graph in browser_
 
 The reservation chart was styled to maintain a consistent **blue fill** for the data, while external table status is only reflected through **border color**, not the fill color.
 
+
+***
+
+## GitHab push
+
+_Screenshot of successful push to GitHab
+
+![Successful push to GitHab](https://github.com/MariaGena/Images-for-second-progect/blob/main/task10/Successful%20push%20to%20GitHab.jpg?raw=true)
+
 ***
 
 ## _Conclusion_
