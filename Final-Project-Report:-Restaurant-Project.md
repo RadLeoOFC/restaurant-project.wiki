@@ -76,6 +76,7 @@ The application is deployed and accessible at:
 - **URL:** http://51.21.181.196:8000/
 - **Username:** `admin@example.com`
 - **Password:** `AdminSecure123!`
+
 These credentials can be used to log in as an administrator and manage the application.
 
 **User Access**
