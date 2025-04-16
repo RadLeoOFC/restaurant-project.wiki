@@ -73,10 +73,17 @@ The application is deployed and accessible at:
 - [http://51.21.181.196:8000/](http://51.21.181.196:8000/)
 
 **Admin Login Credentials:**  
-_Email (Username):_ admin@example.com  
-_Password:_  
-
+- **URL:** http://51.21.181.196:8000/
+- **Username:** `admin@example.com`
+- **Password:** `AdminSecure123!`
 These credentials can be used to log in as an administrator and manage the application.
+
+**User Access**
+- **URL:** http://51.21.181.196:8000/
+- **Username:** `user@example.com`
+- **Password:** `UserSecure123!`
+
+
 
 ***
 
