@@ -63,6 +63,14 @@ A JavaScript snippet ensures desks dynamically update their status class, improv
 _Screenshot suggestion: desk color change on map interaction_  
 _Скрин: изменение цвета стола при взаимодействии на карте_
 
+![Desk color change on map interaction (before start)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Desk%20color%20change%20on%20map%20interaction%20(before%20start).jpg?raw=true)
+
+![Desk color change on map interaction (click moment)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Desk%20color%20change%20on%20map%20interaction%20(click%20moment).jpg?raw=true)
+
+![Desk color change on map interaction](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Desk%20color%20change%20on%20map%20interaction.jpg?raw=true)
+
+![Desk color change on map interaction (after the desk was reserved)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Desk%20color%20change%20on%20map%20interaction%20(after%20the%20desk%20was%20reserved).jpg?raw=true)
+
 ***
 
 ## Reservation Conflict Fixes
