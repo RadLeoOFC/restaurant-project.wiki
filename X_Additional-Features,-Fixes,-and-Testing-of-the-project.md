@@ -10,6 +10,10 @@ Conditional rendering was introduced in the navigation sidebar based on the user
 _Screenshot suggestion: sidebar with visible links for admin and hidden links for regular user_  
 _Скрин: боковая панель с видимыми ссылками для администратора и скрытыми для обычного пользователя_
 
+![Sidebar with visible links for admin and hidden links for regular user (admin interface)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/sidebar%20with%20visible%20links%20for%20admin%20and%20hidden%20links%20for%20regular%20user%20(admin%20interface).jpg?raw=true)
+
+![Sidebar with visible links for admin and hidden links for regular user (regular user interface)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/sidebar%20with%20visible%20links%20for%20admin%20and%20hidden%20links%20for%20regular%20user%20(regular%20user%20interface).jpg?raw=true)
+
 ***
 
 ## Authenticated Username Handling
