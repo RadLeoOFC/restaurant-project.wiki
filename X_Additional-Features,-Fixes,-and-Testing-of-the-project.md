@@ -134,6 +134,10 @@ Added translations for all customer-related labels in English, Bulgarian, and Ge
 _Screenshot suggestion: client profile in different languages_  
 _Скрин: клиентский профиль на разных языках_
 
+![Client profile in different languages (bg)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Client%20profile%20in%20different%20languages%20(bg).jpg?raw=true)
+
+![Client profile in different languages (ru)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Client%20profile%20in%20different%20languages%20(ru).jpg?raw=true)
+
 ***
 
 ## Modal Window Alignment
