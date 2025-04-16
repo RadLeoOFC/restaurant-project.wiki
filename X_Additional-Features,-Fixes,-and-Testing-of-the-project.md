@@ -237,9 +237,27 @@ _Скрин: документ с чеклистом тестирования_
 
 ***
 
+
 ## Conclusion
 
-The additional features, fixes, and UI enhancements significantly improved the project’s usability, stability, and flexibility. Key focus areas such as real-time conflict checking, multilingual support, dynamic desk management, and role-based UI adaptations have elevated the user experience. Integration of snapshots, selected status logic, and full datetime precision ensure robust reservation handling. Final testing and cloud deployment validated the readiness of the system for production use.
+The project was significantly enhanced through the implementation of additional features, fixes, and user interface improvements. These efforts collectively strengthened key areas of the system:
+
+- **Usability**: 
+  Role-based UI adaptations, multilingual support, and improved navigation contributed to a more intuitive and accessible interface.
+
+- **Stability**: 
+  Real-time conflict detection, accurate datetime logic, and consistent data validation improved the system’s reliability.
+
+- **Interface Improvements**: 
+  Dynamic desk management, snapshot functionality, and the selected status logic allowed for responsive and efficient interactions.
+
+- **Feature Robustness**: 
+  Integration of features like temporary reservations, dynamic map updates, and AJAX-driven interactions increased functional depth.
+
+- **Testing and Deployment**: 
+  Thorough checklist-based testing and Dockerized deployment to AWS confirmed the system’s readiness for production use.
+
+_These improvements contributed to a more stable, user-friendly, and deployment-ready reservation system._
 
 
 
