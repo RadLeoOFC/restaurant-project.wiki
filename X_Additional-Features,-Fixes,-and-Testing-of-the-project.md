@@ -123,6 +123,8 @@ Logic ensures one profile per user. Admins can't bind multiple clients to the sa
 _Screenshot suggestion: validation message on duplicate client attempt_  
 _Скрин: сообщение об ошибке при попытке дублирования клиента_
 
+![Validation message on duplicate client attempt](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Validation%20message%20on%20duplicate%20client%20attempt.jpg?raw=true)
+
 ***
 
 ## Fully Localized Client Interface
@@ -163,6 +165,8 @@ Desks can be marked as `selected` for 15-minute temporary reservation. Visual st
 _Screenshot suggestion: desk in "selected" state_  
 _Скрин: стол в статусе "selected"_
 
+
+
 ***
 
 ## Booking Logic with Full Datetime Precision
@@ -172,14 +176,7 @@ Booking logic uses full datetime (not just time) to handle edge cases around mid
 _Screenshot suggestion: timeline or code showing datetime logic_  
 _Скрин: визуализация логики бронирования по datetime_
 
-***
-
-## Booking Conflict Check on Selected Desks
-
-Prevents selecting desks already marked as `selected`.
-
-_Screenshot suggestion: error message when re-selecting selected desk_  
-_Скрин: сообщение об ошибке при повторном выборе выбранного стола_
+![Timeline or code showing datetime logic](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Timeline%20or%20code%20showing%20datetime%20logic.jpg?raw=true)
 
 ***
 
@@ -190,6 +187,8 @@ Manual DB inspection via phpMyAdmin revealed issues like desks resetting at midn
 _Screenshot suggestion: phpMyAdmin view of reservation table_  
 _Скрин: таблица бронирований в phpMyAdmin_
 
+![phpMyAdmin view of reservation table](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/phpMyAdmin%20view%20of%20reservation%20table.jpg?raw=true)
+
 ***
 
 ## Dockerization and AWS Deployment
@@ -199,6 +198,10 @@ Project was dockerized and deployed to Amazon hosting, ensuring portability and 
 _Screenshot suggestion: AWS instance dashboard with running app_  
 _Скрин: панель управления AWS с работающим приложением_
 
+![AWS instance dashboard with running app](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/AWS%20instance%20dashboard%20with%20running%20app_.jpg?raw=true)
+
+![AWS instance dashboard with running app](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/AWS%20instance%20dashboard%20with%20running%20app.jpg?raw=true)
+
 ***
 
 ## Checklist-based Testing
@@ -207,6 +210,8 @@ Project was tested using a custom checklist to ensure feature completeness and b
 
 _Screenshot suggestion: checklist or test results document_  
 _Скрин: документ с чеклистом тестирования_
+
+![Checklist or test results document](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Checklist%20or%20test%20results%20document.jpg?raw=true)
 
 ***
 
