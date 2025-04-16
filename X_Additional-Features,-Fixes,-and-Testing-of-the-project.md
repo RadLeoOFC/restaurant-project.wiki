@@ -350,3 +350,5 @@ _Скрин: пользовательская панель с отображен
 _Screenshot suggestion: opened checklist document in browser_  
 _Скрин: открытый чеклист в браузере_
 
+![Checklist or test results document](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Checklist%20or%20test%20results%20document.jpg?raw=true)
+
