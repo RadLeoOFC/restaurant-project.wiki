@@ -75,6 +75,62 @@ _Скрин: выпадающий список снимков и обновле�
 
 ***
 
+## Linking `customers` to `users`
+
+### _Description_
+Originally, the tasks specified linking customers with reservations. However, no direct relationship between `users` and `customers` was included.
+
+In this project:
+- Each authenticated user is linked to exactly one customer profile (`user_id` foreign key).
+- Reservation creation and validation logic references the currently authenticated user's customer data.
+
+### _Implementation Snippet_
+```php
+$customer = $user->customer;
+$validated['customer_id'] = $customer->id;
+```
+
+### _Screenshot Suggestion_
+_Скриншот формы создания бронирования после входа пользователя, с уже связанной клиентской сущностью._
+
+***
+
+## Duration-Based Reservation Logic
+
+### _Description_
+The original task only required checking desk availability. However, duration control for reservations and time overlap validation were implemented as additional logic.
+
+- The system checks if requested time and duration conflicts with existing reservations.
+- Field `duration_hours` was introduced and validated (2–8 hours).
+- Interface includes a `<select>` for choosing duration.
+
+### _Screenshot Suggestion_
+_Скриншот формы бронирования, показывающий выбор длительности и срабатывание ошибки при конфликте._
+
+***
+
+## Dynamic Desk Status Update Based on Time
+
+### _Description_
+While visual indicators for desk status were requested, real-time updates based on reservation times were not in the specification.
+
+Implemented behavior:
+- On reservation creation or cancellation, the desk’s `status` field is automatically updated based on whether the current time overlaps with any reservation.
+- Possible statuses: `available`, `occupied`, `selected`.
+- Changes apply without needing full page reload (AJAX logic included).
+
+### _Relevant Code_
+Located in:
+- `ReservationController::updateDeskStatus`
+- AJAX reload logic in Blade file `resources/views/desks/map.blade.php`
+
+### _Screenshot Suggestion_
+_Скриншот карты столов, где стол отмечен красным или зелёным в зависимости от времени._
+
+
+***
+
+
 ## Real-time Desk Status Update via JS
 
 A JavaScript snippet ensures desks dynamically update their status class, improving UI reliability during status changes.
