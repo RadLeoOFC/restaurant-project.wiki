@@ -34,6 +34,8 @@ $validated['customer_id'] = $customer->id;
 ### _Screenshot Suggestion_
 _Скриншот формы создания бронирования после входа пользователя, с уже связанной клиентской сущностью._
 
+![Reservation creation form after the user logs in, with the client entity already linked](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Reservation%20creation%20form%20after%20the%20user%20logs%20in,%20with%20the%20client%20entity%20already%20linked..jpg?raw=true)
+
 ***
 
 ## Duration-Based Reservation Logic
@@ -47,6 +49,10 @@ The original task only required checking desk availability. However, duration co
 
 ### _Screenshot Suggestion_
 _Скриншот формы бронирования, показывающий выбор длительности и срабатывание ошибки при конфликте._
+
+![Reservation form showing the duration selection and the error triggered when there is a conflict](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Reservation%20form%20showing%20the%20duration%20selection%20and%20the%20error%20triggered%20when%20there%20is%20a%20conflict.jpg?raw=true)
+
+![Reservation form showing the duration selection and the error triggered when there is a conflict](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Reservation%20form%20showing%20the%20duration%20selection%20and%20the%20error%20triggered%20when%20there%20is%20a%20conflict..jpg?raw=true)
 
 ***
 
