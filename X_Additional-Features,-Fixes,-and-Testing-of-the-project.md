@@ -16,69 +16,6 @@ _Скрин: боковая панель с видимыми ссылками д
 
 ***
 
-## Authenticated Username Handling
-
-Access to `Auth::user()->name` was secured using null checks and the `optional()` helper, avoiding errors when accessed by guest users or during tests.
-
-_Screenshot suggestion: display of username in header with guest access_  
-_Скрин: отображение имени пользователя в хедере при доступе как гость_
-
-***
-
-## Test Stabilization
-
-Test cases were updated to reflect new authorization requirements. Fixed the "Attempt to read property 'name' on null" error by securing user references.
-
-_Screenshot suggestion: test case passing in PHPUnit_  
-_Скрин: прохождение тестов в PHPUnit_
-
-***
-
-## Blade Template Logic Enhancements
-
-Templates such as `sidebar.blade.php`, `navigation.blade.php`, and `footer.blade.php` were refactored to support both admin and regular user contexts, including multilingual support.
-
-_Screenshot suggestion: multilingual navigation bar with user context_  
-_Скрин: многоязычная навигационная панель с учетом роли пользователя_
-
-***
-
-## Localized Panel Titles and Labels
-
-Dynamic panel headers were implemented using translation keys (e.g., `__('messages.key')`), adapting UI labels to user languages.
-
-_Screenshot suggestion: dashboard with localized titles_  
-_Скрин: панель с локализованными заголовками_
-
-***
-
-## Safe Component Rendering in Guest Mode
-
-Checks were added to safely render dropdowns and panels based on user authentication status, crucial for guest users or during automated tests.
-
-_Screenshot suggestion: dropdown menu hidden in guest mode_  
-_Скрин: скрытое выпадающее меню в режиме гостя_
-
-***
-
-## Language Switcher via Blade and Controller
-
-A dropdown for language selection was added in the navbar, with preferences handled via controller routes.
-
-_Screenshot suggestion: language switcher in navbar_  
-_Скрин: переключатель языка в навбаре_
-
-***
-
-## Desk Layout Snapshots
-
-Snapshots allow saved desk layouts to be loaded by date. Dropdown menu lets users select snapshots, updating desk positions and statuses dynamically.
-
-_Screenshot suggestion: snapshot selector and updated desk layout_  
-_Скрин: выпадающий список снимков и обновленная карта столов_
-
-***
-
 ## Linking `customers` to `users`
 
 ### _Description_
