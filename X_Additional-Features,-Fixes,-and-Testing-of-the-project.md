@@ -71,22 +71,14 @@ _Скрин: изменение цвета стола при взаимодей�
 
 ***
 
-## Reservation Conflict Fixes
+## Reservation Conflict Notifications
 
-Warning messages about booking conflicts now reset automatically when selecting a different desk.
+Dynamic warnings are displayed in the modal if fields are incomplete or the desk is occupied.
 
-_Screenshot suggestion: cleared warning message after desk change_  
-_Скрин: скрытое предупреждение после выбора другого стола_
+_Screenshot suggestion: modal with dynamic conflict message_  
+_Скрин: модальное окно с предупреждением о конфликте_
 
-***
-
-## Accurate Reservation Conflict Checking with Carbon
-
-Carbon methods were used to validate reservation overlaps using full datetime precision.
-
-_Screenshot suggestion: log output or modal showing conflict detection_  
-_Скрин: модальное окно или лог с информацией о конфликте_
-
+![Modal with dynamic conflict message](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Modal%20with%20dynamic%20conflict%20message.jpg?raw=true)
 ***
 
 ## Advanced Reservation Checks via AJAX
@@ -96,14 +88,18 @@ Implemented an AJAX call to `/reservations/check-conflict` for real-time conflic
 _Screenshot suggestion: warning message from AJAX result_  
 _Скрин: сообщение о конфликте, полученное через AJAX_
 
+![Warning message to user without customer profile](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Warning%20message%20to%20user%20without%20customer%20profile.jpg?raw=true)
+
 ***
 
-## Reservation Conflict Notifications
+## Reservation Conflict Fixes
 
-Dynamic warnings are displayed in the modal if fields are incomplete or the desk is occupied.
+Warning messages about booking conflicts now reset automatically when selecting a different desk.
 
-_Screenshot suggestion: modal with dynamic conflict message_  
-_Скрин: модальное окно с предупреждением о конфликте_
+_Screenshot suggestion: cleared warning message after desk change_  
+_Скрин: скрытое предупреждение после выбора другого стола_
+
+![Cleared warning message after desk change](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Cleared%20warning%20message%20after%20desk%20change.jpg?raw=true)
 
 ***
 
