@@ -82,15 +82,6 @@ _Скрин: скрытое предупреждение после выбора
 
 ***
 
-## Snapshot Rendering Optimization
-
-Snapshots are applied without full DOM reload, using the `updateDeskPositions()` function.
-
-_Screenshot suggestion: snapshot loading without page refresh_  
-_Скрин: загрузка снимка без перезагрузки страницы_
-
-***
-
 ## Accurate Reservation Conflict Checking with Carbon
 
 Carbon methods were used to validate reservation overlaps using full datetime precision.
