@@ -250,13 +250,14 @@ _These improvements contributed to a more stable, user-friendly, and deployment-
 - **Username:** `admin@example.com`
 - **Password:** `AdminSecure123!`
 
-_Screenshot suggestion: admin panel dashboard_  
-_Скрин: панель управления для администратора_
-
 ### User Access
 - **URL:** http://51.21.181.196:8000/
 - **Username:** `user@example.com`
 - **Password:** `UserSecure123!`
+
+
+_Screenshot suggestion: admin panel dashboard_  
+_Скрин: панель управления для администратора_
 
 _Screenshot suggestion: user dashboard with personal profile view_  
 _Скрин: пользовательская панель с отображением профиля_
