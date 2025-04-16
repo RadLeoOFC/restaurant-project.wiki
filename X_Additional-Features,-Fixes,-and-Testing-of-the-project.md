@@ -165,7 +165,9 @@ Desks can be marked as `selected` for 15-minute temporary reservation. Visual st
 _Screenshot suggestion: desk in "selected" state_  
 _Скрин: стол в статусе "selected"_
 
+![Desk in selected status](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Desk%20in%20selected%20status.jpg?raw=true)
 
+![Desk in the selected status](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Desk%20in%20the%20selected%20status.jpg?raw=true)
 
 ***
 
