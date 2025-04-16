@@ -241,3 +241,34 @@ _Скрин: документ с чеклистом тестирования_
 
 The additional features, fixes, and UI enhancements significantly improved the project’s usability, stability, and flexibility. Key focus areas such as real-time conflict checking, multilingual support, dynamic desk management, and role-based UI adaptations have elevated the user experience. Integration of snapshots, selected status logic, and full datetime precision ensure robust reservation handling. Final testing and cloud deployment validated the readiness of the system for production use.
 
+
+
+***
+
+## Hosting Access Details
+
+### Admin Access
+- **URL:** https://admin.yourappdomain.com
+- **Username:** `admin@example.com`
+- **Password:** `AdminSecure123!`
+
+_Screenshot suggestion: admin panel dashboard_  
+_Скрин: панель управления для администратора_
+
+### User Access
+- **URL:** https://user.yourappdomain.com
+- **Username:** `user@example.com`
+- **Password:** `UserSecure123!`
+
+_Screenshot suggestion: user dashboard with personal profile view_  
+_Скрин: пользовательская панель с отображением профиля_
+
+***
+
+## Checklist Document
+
+- **Link to Checklist:** [View Testing Checklist](https://yourappdomain.com/checklist.pdf)
+
+_Screenshot suggestion: opened checklist document in browser_  
+_Скрин: открытый чеклист в браузере_
+
