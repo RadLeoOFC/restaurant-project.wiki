@@ -252,12 +252,12 @@ _These improvements contributed to a more stable, user-friendly, and deployment-
 ### Admin Access
 - **URL:** http://51.21.181.196:8000/
 - **Username:** `admin@example.com`
-- **Password:** `AdminSecure123!`
+- **Password:** `password`
 
 ### User Access
 - **URL:** http://51.21.181.196:8000/
-- **Username:** `user@example.com`
-- **Password:** `UserSecure123!`
+- **Username:** `milena@gmail.com`
+- **Password:** `milenaafanasieva`
 
 
 _Screenshot suggestion: admin panel dashboard_  
