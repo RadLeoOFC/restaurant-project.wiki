@@ -70,8 +70,7 @@ All 10 tasks outlined for the educational internship project have been successfu
 
 The application is deployed and accessible at:
 
-- [http://13.51.156.86:8080/register](http://13.51.156.86:8080/register)
-- [http://13.51.156.86:8080/memberships](http://13.51.156.86:8080/memberships)
+- [http://51.21.181.196:8000/](http://51.21.181.196:8000/)
 
 **Admin Login Credentials:**  
 _Email (Username):_ admin@example.com  
