@@ -69,8 +69,6 @@ _Скрин: изменение цвета стола при взаимодей�
 
 ![Desk color change on map interaction](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Desk%20color%20change%20on%20map%20interaction.jpg?raw=true)
 
-![Desk color change on map interaction (after the desk was reserved)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Desk%20color%20change%20on%20map%20interaction%20(after%20the%20desk%20was%20reserved).jpg?raw=true)
-
 ***
 
 ## Reservation Conflict Fixes
@@ -88,15 +86,6 @@ Carbon methods were used to validate reservation overlaps using full datetime pr
 
 _Screenshot suggestion: log output or modal showing conflict detection_  
 _Скрин: модальное окно или лог с информацией о конфликте_
-
-***
-
-## Visual Differentiation for External Desks
-
-External desks are styled with a blue background and dashed border, and are restricted from being moved.
-
-_Screenshot suggestion: external desk visual style on map_  
-_Скрин: внешний стол с синим фоном и пунктирной рамкой_
 
 ***
 
@@ -152,6 +141,8 @@ Modals were left-aligned for better visibility during editing and reservation ac
 _Screenshot suggestion: left-aligned modal view_  
 _Скрин: модальное окно, смещенное влево_
 
+![left-aligned modal view](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/left-aligned%20modal%20view.jpg?raw=true)
+
 ***
 
 ## Dynamic Filtering by Date and Time
@@ -160,6 +151,8 @@ Color-coded availability is shown dynamically as users select date, time, and du
 
 _Screenshot suggestion: map update after date/time selection_  
 _Скрин: карта с обновленной раскраской после выбора даты и времени_
+
+![Desk color change on map interaction (after the desk was reserved)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Desk%20color%20change%20on%20map%20interaction%20(after%20the%20desk%20was%20reserved).jpg?raw=true)
 
 ***
 
