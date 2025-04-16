@@ -56,28 +56,6 @@ _Скриншот формы бронирования, показывающий 
 
 ***
 
-## Dynamic Desk Status Update Based on Time
-
-### _Description_
-While visual indicators for desk status were requested, real-time updates based on reservation times were not in the specification.
-
-Implemented behavior:
-- On reservation creation or cancellation, the desk’s `status` field is automatically updated based on whether the current time overlaps with any reservation.
-- Possible statuses: `available`, `occupied`, `selected`.
-- Changes apply without needing full page reload (AJAX logic included).
-
-### _Relevant Code_
-Located in:
-- `ReservationController::updateDeskStatus`
-- AJAX reload logic in Blade file `resources/views/desks/map.blade.php`
-
-### _Screenshot Suggestion_
-_Скриншот карты столов, где стол отмечен красным или зелёным в зависимости от времени._
-
-
-***
-
-
 ## Real-time Desk Status Update via JS
 
 A JavaScript snippet ensures desks dynamically update their status class, improving UI reliability during status changes.
