@@ -110,6 +110,10 @@ Regular users see only their profile, renamed menu items, and localized messages
 _Screenshot suggestion: user-specific client interface_  
 _Скрин: интерфейс клиента, адаптированный под пользователя_
 
+![User-specific customers interface (Regular user)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/User-specific%20customers%20interface%20(Regular%20user).jpg?raw=true)
+
+![User-specific customers interface (Admin).](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/User-specific%20customers%20interface%20(Admin).jpg?raw=true)
+
 ***
 
 ## Duplicate Client Prevention
