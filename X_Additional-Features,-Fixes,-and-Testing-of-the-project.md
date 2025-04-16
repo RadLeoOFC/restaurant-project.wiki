@@ -285,7 +285,7 @@ _Скрин: пользовательская панель с отображен
 
 ## Checklist Document
 
-- **Link to Checklist:** [[View Testing Checklist](https://yourappdomain.com/checklist.pdf](https://docs.google.com/spreadsheets/d/1Vrpbd4agkEtmEt3mp9fs9AXZCUAGcZ1EvI4e2756oJg/edit?usp=sharing))
+- **Link to Checklist:** [View Testing Checklist](https://yourappdomain.com/checklist.pdf](https://docs.google.com/spreadsheets/d/1Vrpbd4agkEtmEt3mp9fs9AXZCUAGcZ1EvI4e2756oJg/edit?usp=sharing))
 
 _Screenshot suggestion: opened checklist document in browser_  
 _Скрин: открытый чеклист в браузере_
