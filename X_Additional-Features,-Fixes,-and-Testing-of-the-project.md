@@ -248,7 +248,7 @@ The additional features, fixes, and UI enhancements significantly improved the p
 ## Hosting Access Details
 
 ### Admin Access
-- **URL:** https://admin.yourappdomain.com
+- **URL:** http://51.21.181.196:8000/
 - **Username:** `admin@example.com`
 - **Password:** `AdminSecure123!`
 
@@ -256,7 +256,7 @@ _Screenshot suggestion: admin panel dashboard_
 _Скрин: панель управления для администратора_
 
 ### User Access
-- **URL:** https://user.yourappdomain.com
+- **URL:** http://51.21.181.196:8000/
 - **Username:** `user@example.com`
 - **Password:** `UserSecure123!`
 
@@ -267,7 +267,7 @@ _Скрин: пользовательская панель с отображен
 
 ## Checklist Document
 
-- **Link to Checklist:** [View Testing Checklist](https://yourappdomain.com/checklist.pdf)
+- **Link to Checklist:** [[View Testing Checklist](https://yourappdomain.com/checklist.pdf](https://docs.google.com/spreadsheets/d/1Vrpbd4agkEtmEt3mp9fs9AXZCUAGcZ1EvI4e2756oJg/edit?usp=sharing))
 
 _Screenshot suggestion: opened checklist document in browser_  
 _Скрин: открытый чеклист в браузере_
