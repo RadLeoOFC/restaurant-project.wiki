@@ -1,212 +1,243 @@
+
 # X_Additional Features, Fixes, and Testing of the Project
 
-## A. Improved Sidebar and Navigation Logic
+***
 
-Conditional rendering of navigation links was implemented based on the user's role using `Auth::user()->role`. This enhances layout management and prevents unauthorized access.
+## Enhanced Sidebar Logic and Navigation
 
-_Screenshot suggestion:_ *Sidebar with admin and user role views side-by-side.*  
-_Скрин: Боковая панель, отображающая разные ссылки в зависимости от роли пользователя._
+Conditional rendering was introduced in the navigation sidebar based on the user's role (`Auth::user()->role`). This prevents unauthorized access and simplifies layout management.
+
+_Screenshot suggestion: sidebar with visible links for admin and hidden links for regular user_  
+_Скрин: боковая панель с видимыми ссылками для администратора и скрытыми для обычного пользователя_
 
 ***
 
-## B. Secure Access to Authenticated User Name
+## Authenticated Username Handling
 
-Safe access to `Auth::user()->name` was provided using `optional()` helper to prevent null reference errors, especially useful during guest sessions or testing.
+Access to `Auth::user()->name` was secured using null checks and the `optional()` helper, avoiding errors when accessed by guest users or during tests.
 
-_Screenshot suggestion:_ *Blade snippet showing optional user name usage.*  
-_Скрин: Фрагмент шаблона Blade с использованием optional(Auth::user())._
-
-***
-
-## C. Test Stabilization
-
-Tests were updated to ensure authentication is accounted for. Fixed error "Attempt to read property 'name' on null".
-
-_Screenshot suggestion:_ *PHPUnit test result with successful authentication tests.*  
-_Скрин: Результаты тестов PHPUnit после исправления ошибок авторизации._
+_Screenshot suggestion: display of username in header with guest access_  
+_Скрин: отображение имени пользователя в хедере при доступе как гость_
 
 ***
 
-## D. Enhanced Blade Template Logic
+## Test Stabilization
 
-Templates were rewritten to support admin and user contexts, with multilingual support using `__('messages.key')`.
+Test cases were updated to reflect new authorization requirements. Fixed the "Attempt to read property 'name' on null" error by securing user references.
 
-_Screenshot suggestion:_ *Blade file highlighting multilingual and role-based rendering.*  
-_Скрин: Шаблон Blade с мультиязычной поддержкой и логикой по ролям._
-
-***
-
-## E. Localized Panel Headers and Labels
-
-Dynamic panel headers and labels were loaded from translation files according to user role.
-
-_Screenshot suggestion:_ *Page headers showing multilingual changes.*  
-_Скрин: Заголовки страниц, переведённые на разные языки._
+_Screenshot suggestion: test case passing in PHPUnit_  
+_Скрин: прохождение тестов в PHPUnit_
 
 ***
 
-## F. Safe Component Rendering in Guest Mode
+## Blade Template Logic Enhancements
 
-Added checks for user authorization to conditionally display components like dropdowns and sidebars in guest mode.
+Templates such as `sidebar.blade.php`, `navigation.blade.php`, and `footer.blade.php` were refactored to support both admin and regular user contexts, including multilingual support.
 
-_Screenshot suggestion:_ *UI with guest mode view where sidebar is hidden.*  
-_Скрин: Интерфейс в режиме гостя с отсутствующими компонентами боковой панели._
-
-***
-
-## G. Language Switcher via Blade and Controller
-
-A dropdown was added in the navbar for language switching. Preferences are saved and processed through controller routes.
-
-_Screenshot suggestion:_ *Navbar with language dropdown active.*  
-_Скрин: Навигационная панель с раскрывающимся списком языков._
+_Screenshot suggestion: multilingual navigation bar with user context_  
+_Скрин: многоязычная навигационная панель с учетом роли пользователя_
 
 ***
 
-## 1. Snapshot System for Desk Layouts
+## Localized Panel Titles and Labels
 
-Snapshots of desk arrangements were implemented. User can select a snapshot from a dropdown to dynamically update all desk positions and statuses.
+Dynamic panel headers were implemented using translation keys (e.g., `__('messages.key')`), adapting UI labels to user languages.
 
-_Screenshot suggestion:_ *Snapshot dropdown and dynamic desk update in map.*  
-_Скрин: Выпадающий список снимков и визуальное обновление карты столов._
-
-***
-
-## 2. JavaScript Desk Status Update
-
-Desks visually change status dynamically based on `desk.status` using JavaScript logic.
-
-_Screenshot suggestion:_ *Code snippet and resulting UI status change.*  
-_Скрин: JS-код обновления статуса и изменяющийся статус стола на карте._
+_Screenshot suggestion: dashboard with localized titles_  
+_Скрин: панель с локализованными заголовками_
 
 ***
 
-## 3. Fix for Reservation Conflict Modal Bug
+## Safe Component Rendering in Guest Mode
 
-The reservation warning message now automatically resets when a different desk is selected.
+Checks were added to safely render dropdowns and panels based on user authentication status, crucial for guest users or during automated tests.
 
-_Screenshot suggestion:_ *Before/after modal warning behavior.*  
-_Скрин: Модалка с предупреждением до и после исправления бага._
-
-***
-
-## 4. Repeated Desk Position Loads Without Full Refresh
-
-Map positions update via `updateDeskPositions()` without reloading the DOM.
-
-_Screenshot suggestion:_ *Desk layout updating dynamically without page refresh.*  
-_Скрин: Обновление карты столов без полной перезагрузки страницы._
+_Screenshot suggestion: dropdown menu hidden in guest mode_  
+_Скрин: скрытое выпадающее меню в режиме гостя_
 
 ***
 
-## 5. Carbon-Based Conflict Validation
+## Language Switcher via Blade and Controller
 
-Used `Carbon::parse(...)->addHours(...)` with `lt()` and `gt()` to ensure accurate time conflict detection in reservations.
+A dropdown for language selection was added in the navbar, with preferences handled via controller routes.
 
-_Screenshot suggestion:_ *Code snippet with Carbon and validation logic.*  
-_Скрин: PHP-код с использованием Carbon и логикой проверки пересечений времени._
-
-***
-
-## 6. External Desk Visuals and Restrictions
-
-External desks were styled distinctly (blue background, dashed border) and their functionality was limited (e.g., no drag).
-
-_Screenshot suggestion:_ *Map showing external desks clearly distinguished.*  
-_Скрин: Карта с внешними столами, визуально отличающимися от обычных._
+_Screenshot suggestion: language switcher in navbar_  
+_Скрин: переключатель языка в навбаре_
 
 ***
 
-## 7. AJAX-Based Reservation Conflict Checking
+## Desk Layout Snapshots
 
-Before submitting the form, a request to `/reservations/check-conflict` checks desk availability. Conflicts prevent form submission.
+Snapshots allow saved desk layouts to be loaded by date. Dropdown menu lets users select snapshots, updating desk positions and statuses dynamically.
 
-_Screenshot suggestion:_ *AJAX response and UI feedback without page reload.*  
-_Скрин: Проверка конфликта через AJAX и предупреждение без перезагрузки страницы._
-
-***
-
-## 8. Enhanced Customer Interface for Users
-
-Regular users see a renamed and simplified profile interface (e.g., “My Profile” instead of “Clients”), localized into three languages.
-
-_Screenshot suggestion:_ *Client view for a user vs admin view.*  
-_Скрин: Интерфейс профиля обычного пользователя и администратора._
+_Screenshot suggestion: snapshot selector and updated desk layout_  
+_Скрин: выпадающий список снимков и обновленная карта столов_
 
 ***
 
-## 9. Duplicate Client Protection
+## Real-time Desk Status Update via JS
 
-Regular users can create only one profile; admins can’t assign two clients to one user.
+A JavaScript snippet ensures desks dynamically update their status class, improving UI reliability during status changes.
 
-_Screenshot suggestion:_ *Validation error on duplicate client creation.*  
-_Скрин: Сообщение об ошибке при попытке создать второго клиента._
-
-***
-
-## 10. Full Multilingual Client Interface
-
-Client-related terms (create, edit, success messages) were fully localized.
-
-_Screenshot suggestion:_ *Translated messages in UI.*  
-_Скрин: Интерфейс клиента с переводами на английский, болгарский, немецкий._
+_Screenshot suggestion: desk color change on map interaction_  
+_Скрин: изменение цвета стола при взаимодействии на карте_
 
 ***
 
-## 11. Improved Modal Window Positioning
+## Reservation Conflict Fixes
 
-Modals were shifted to the left to improve map usability while editing.
+Warning messages about booking conflicts now reset automatically when selecting a different desk.
 
-_Screenshot suggestion:_ *Left-aligned modal in UI.*  
-_Скрин: Модальное окно, смещенное влево, не перекрывающее карту._
-
-***
-
-## 12. Real-time Desk Filtering by Date and Time
-
-Selecting a future time updates desk statuses dynamically via `updateMapForFutureTime()` and `/desks/future-statuses`.
-
-_Screenshot suggestion:_ *Desk map before and after selecting future time.*  
-_Скрин: Карта столов до и после выбора будущей даты и времени._
+_Screenshot suggestion: cleared warning message after desk change_  
+_Скрин: скрытое предупреждение после выбора другого стола_
 
 ***
 
-## 13. Protection Against Selected Desks Rebooking
+## Snapshot Rendering Optimization
 
-Controller logic prevents re-selecting desks already in a `selected` status.
+Snapshots are applied without full DOM reload, using the `updateDeskPositions()` function.
 
-_Screenshot suggestion:_ *Error feedback when selecting already reserved desk.*  
-_Скрин: Ошибка при попытке повторного выбора уже временно забронированного стола._
-
-***
-
-## 14. phpMyAdmin Data Validation
-
-Used phpMyAdmin to inspect data anomalies, like desks becoming free at midnight and overlaps.
-
-_Screenshot suggestion:_ *phpMyAdmin table with time overlap sample.*  
-_Скрин: Таблица phpMyAdmin с пересечением времени бронирования._
+_Screenshot suggestion: snapshot loading without page refresh_  
+_Скрин: загрузка снимка без перезагрузки страницы_
 
 ***
 
-## Dockerization and Hosting
+## Accurate Reservation Conflict Checking with Carbon
 
-Project was dockerized and deployed to Amazon hosting for stable production deployment.
+Carbon methods were used to validate reservation overlaps using full datetime precision.
 
-_Screenshot suggestion:_ *AWS instance console and Docker containers running.*  
-_Скрин: Консоль AWS и запущенные контейнеры Docker._
-
-***
-
-## Testing with Custom Checklist
-
-All features were tested using a developed checklist, ensuring feature integrity and bug elimination.
-
-_Screenshot suggestion:_ *Checklist in use with checkmarks for passed features.*  
-_Скрин: Чеклист с пометками проверенных пунктов._
+_Screenshot suggestion: log output or modal showing conflict detection_  
+_Скрин: модальное окно или лог с информацией о конфликте_
 
 ***
 
-# Conclusion
+## Visual Differentiation for External Desks
 
-The additional features and fixes significantly improved the overall user experience, enhanced system logic integrity, and ensured scalability and maintainability. Interactive UX, robust backend validation, and language adaptability made the project production-ready and user-focused.
+External desks are styled with a blue background and dashed border, and are restricted from being moved.
+
+_Screenshot suggestion: external desk visual style on map_  
+_Скрин: внешний стол с синим фоном и пунктирной рамкой_
+
+***
+
+## Advanced Reservation Checks via AJAX
+
+Implemented an AJAX call to `/reservations/check-conflict` for real-time conflict validation before submission, improving UX.
+
+_Screenshot suggestion: warning message from AJAX result_  
+_Скрин: сообщение о конфликте, полученное через AJAX_
+
+***
+
+## Reservation Conflict Notifications
+
+Dynamic warnings are displayed in the modal if fields are incomplete or the desk is occupied.
+
+_Screenshot suggestion: modal with dynamic conflict message_  
+_Скрин: модальное окно с предупреждением о конфликте_
+
+***
+
+## Role-based Customer Interface
+
+Regular users see only their profile, renamed menu items, and localized messages. Admins see all clients.
+
+_Screenshot suggestion: user-specific client interface_  
+_Скрин: интерфейс клиента, адаптированный под пользователя_
+
+***
+
+## Duplicate Client Prevention
+
+Logic ensures one profile per user. Admins can't bind multiple clients to the same user.
+
+_Screenshot suggestion: validation message on duplicate client attempt_  
+_Скрин: сообщение об ошибке при попытке дублирования клиента_
+
+***
+
+## Fully Localized Client Interface
+
+Added translations for all customer-related labels in English, Bulgarian, and German.
+
+_Screenshot suggestion: client profile in different languages_  
+_Скрин: клиентский профиль на разных языках_
+
+***
+
+## Modal Window Alignment
+
+Modals were left-aligned for better visibility during editing and reservation actions.
+
+_Screenshot suggestion: left-aligned modal view_  
+_Скрин: модальное окно, смещенное влево_
+
+***
+
+## Dynamic Filtering by Date and Time
+
+Color-coded availability is shown dynamically as users select date, time, and duration.
+
+_Screenshot suggestion: map update after date/time selection_  
+_Скрин: карта с обновленной раскраской после выбора даты и времени_
+
+***
+
+## Selected Status for Temporary Bookings
+
+Desks can be marked as `selected` for 15-minute temporary reservation. Visual style: orange (standard) or orange border (external).
+
+_Screenshot suggestion: desk in "selected" state_  
+_Скрин: стол в статусе "selected"_
+
+***
+
+## Booking Logic with Full Datetime Precision
+
+Booking logic uses full datetime (not just time) to handle edge cases around midnight.
+
+_Screenshot suggestion: timeline or code showing datetime logic_  
+_Скрин: визуализация логики бронирования по datetime_
+
+***
+
+## Booking Conflict Check on Selected Desks
+
+Prevents selecting desks already marked as `selected`.
+
+_Screenshot suggestion: error message when re-selecting selected desk_  
+_Скрин: сообщение об ошибке при повторном выборе выбранного стола_
+
+***
+
+## phpMyAdmin Data Check
+
+Manual DB inspection via phpMyAdmin revealed issues like desks resetting at midnight.
+
+_Screenshot suggestion: phpMyAdmin view of reservation table_  
+_Скрин: таблица бронирований в phpMyAdmin_
+
+***
+
+## Dockerization and AWS Deployment
+
+Project was dockerized and deployed to Amazon hosting, ensuring portability and scalability.
+
+_Screenshot suggestion: AWS instance dashboard with running app_  
+_Скрин: панель управления AWS с работающим приложением_
+
+***
+
+## Checklist-based Testing
+
+Project was tested using a custom checklist to ensure feature completeness and bug-free operation.
+
+_Screenshot suggestion: checklist or test results document_  
+_Скрин: документ с чеклистом тестирования_
+
+***
+
+## Conclusion
+
+The additional features, fixes, and UI enhancements significantly improved the project’s usability, stability, and flexibility. Key focus areas such as real-time conflict checking, multilingual support, dynamic desk management, and role-based UI adaptations have elevated the user experience. Integration of snapshots, selected status logic, and full datetime precision ensure robust reservation handling. Final testing and cloud deployment validated the readiness of the system for production use.
+
