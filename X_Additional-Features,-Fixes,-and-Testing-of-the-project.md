@@ -14,6 +14,10 @@ _Screenshot suggestion: sidebar with visible links for admin and hidden links fo
 
 ![Dashboard in regular user interface on PC](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Sidebar%20%20with%20%20visible%20links%20for%20admin%20%20and%20hidden%20links%20for%20regular%20user%20(regular%20user%20interface).jpg?raw=true)
 
+![Admin dashboard on mobile phone (Bulgarian language)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Admin%20dashboard%20on%20mobile%20phone%20(Bulgarian%20language).jpg?raw=true)
+
+![Admin dashboard on mobile phone (English language)](https://github.com/MariaGena/Images-for-second-progect/blob/main/TASK%2010++/Admin%20dashboard%20on%20mobile%20phone%20(English%20language).jpg?raw=true)
+
 ***
 
 ## Linking `customers` to `users`
