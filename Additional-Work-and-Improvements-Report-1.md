@@ -62,6 +62,26 @@ Based on the tasks and the provided example, several improvements and enhancemen
 
 ***
 
+### Admin Credentials for the Application on AWS Server
+
+The application is deployed and accessible at:
+
+- [http://51.21.181.196:8000/](http://51.21.181.196:8000/)
+
+**Admin Login Credentials:**  
+- **URL:** http://44.199.47.104:8000/
+- **Username:** `admin@example.com`
+- **Password:** `password`
+
+These credentials can be used to log in as an administrator and manage the application.
+
+**User Access**
+- **URL:** http://44.199.47.104:8000/
+- **Username:** `milena@gmail.com`
+- **Password:** `milenaafanasieva`
+
+***
+
 ## _Conclusion_
 
 Most of the suggested improvements have been successfully implemented, particularly those related to the desk map interface and overall user experience. A few tasks remain for further development, including external desk logic and the mobile adaptation of the language switcher.
