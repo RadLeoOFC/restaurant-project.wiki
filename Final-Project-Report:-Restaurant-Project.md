@@ -70,17 +70,17 @@ All 10 tasks outlined for the educational internship project have been successfu
 
 The application is deployed and accessible at:
 
-- [http://51.21.181.196:8000/](http://51.21.181.196:8000/)
+- [ http://44.199.47.104:8000/](http://44.199.47.104:8000/)
 
 **Admin Login Credentials:**  
-- **URL:** http://51.21.181.196:8000/
+- **URL:**  http://44.199.47.104:8000/
 - **Username:** `admin@example.com`
 - **Password:** `password`
 
 These credentials can be used to log in as an administrator and manage the application.
 
 **User Access**
-- **URL:** http://51.21.181.196:8000/
+- **URL:**  http://44.199.47.104:8000/
 - **Username:** `milena@gmail.com`
 - **Password:** `milenaafanasieva`
 
