@@ -66,7 +66,7 @@ Based on the tasks and the provided example, several improvements and enhancemen
 
 The application is deployed and accessible at:
 
-- [http://51.21.181.196:8000/](http://51.21.181.196:8000/)
+- [http://44.199.47.104:8000/](http://44.199.47.104:8000/)
 
 **Admin Login Credentials:**  
 - **URL:** http://44.199.47.104:8000/
